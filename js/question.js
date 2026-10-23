@@ -1597,7 +1597,7 @@ const question = [
       "id": 8,
       "question": "Hogy nevezik a teniszben a fogadhatatlan szervát?",
       "options": ["szett", "brék", "ász", "necc"],
-      "answer": 0,
+      "answer": 2,
       "expl": "Ásznak nevezzük és azonnali pontszerzést jelent az adogató számára, ha a fogadó fél bele sem tud érni a szabályos adogatásba."
     }, {
       "date": "10-23",
