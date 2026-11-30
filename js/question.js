@@ -1,4 +1,4 @@
-const question = const question = [
+let question = [
     {
       "date": "10-1",
       "id": 1,
