@@ -4272,4 +4272,4032 @@ const question = [
       "options": ["Betsabé", "Sára", "Mirjám", "Debóra"],
       "answer": 2,
       "expl": "Mózes nővérét Mirjámnak hívták."
-    }, ]
+    }, 
+ {
+    "date": "2026-12-01",
+    "id": 1,
+    "question": "🎄 Melyik országban született a karácsonyfa-állítás hagyománya a XVI. században?",
+    "options": [
+      "Németországban",
+      "Angliában",
+      "Franciaországban",
+      "Svédországban"
+    ],
+    "answer": 0,
+    "expl": "A fenyőfa-állítás és díszítés hagyománya a rajnai vidékről terjedt el, és kezdetben almával, dióval, valamint papírvirágokkal díszítették a fákat.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-01",
+    "id": 2,
+    "question": "Melyik ország területén van a Gibson-sivatag?",
+    "options": [
+      "Jordánia",
+      "Afganisztán",
+      "Szíria",
+      "Ausztrália"
+    ],
+    "answer": 3,
+    "expl": "A Gibson-sivatag Ausztráliában található.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-01",
+    "id": 3,
+    "question": "Melyik sportág híres képviselője volt Marita Koch?",
+    "options": [
+      "műkorcsolya",
+      "atlétika",
+      "tenisz",
+      "úszás"
+    ],
+    "answer": 1,
+    "expl": "Marita Koch német atléta (rövidtávfutó) volt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-01",
+    "id": 4,
+    "question": "Miből készül a hecsedli?",
+    "options": [
+      "borjúhúsból",
+      "túróból",
+      "kelt tésztából",
+      "csipkebogyóból"
+    ],
+    "answer": 3,
+    "expl": "A hecsedli csipkebogyólekvár.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-01",
+    "id": 5,
+    "question": "Mi a cimet?",
+    "options": [
+      "burgonyaétel",
+      "arab fejfedő",
+      "őrölt fahéj",
+      "kisüsti szilvapálinka"
+    ],
+    "answer": 2,
+    "expl": "A cimet őrölt fahéj.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-01",
+    "id": 6,
+    "question": "Melyik emlőst nevezik belugának is?",
+    "options": [
+      "az elefántot",
+      "a párducot",
+      "a fehér bálnát",
+      "a gepárdot"
+    ],
+    "answer": 2,
+    "expl": "Beluga a fehér bálna másik neve.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-01",
+    "id": 7,
+    "question": "Ki a germán mitológia főistene?",
+    "options": [
+      "Szigfrid",
+      "Odin",
+      "Beowulf",
+      "Thor"
+    ],
+    "answer": 1,
+    "expl": "A germán mitológia főistene Odin.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-01",
+    "id": 8,
+    "question": "Melyik fáraó építtette az Abu Szimbel-i Sziklatemplomot?",
+    "options": [
+      "II. Ramszesz",
+      "Tutanhamon",
+      "Dzsószer",
+      "IV. Amenhotep"
+    ],
+    "answer": 0,
+    "expl": "Az Abu Szimbel-i Sziklatemplomot II. Ramszesz építtette.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-01",
+    "id": 9,
+    "question": "Ki volt Gvadányi József?",
+    "options": [
+      "érsek",
+      "költő",
+      "mérnök",
+      "filozófus"
+    ],
+    "answer": 1,
+    "expl": "Gvadányi József költő volt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-01",
+    "id": 10,
+     "question": "Budapesten felavatják a Zeneakadémia új épületét; irodalmi Nobel-díjat kap Rudyard Kipling angol író; Csontváry Kosztka Tivadar megfesti a *Magányos cédrus*, Pablo Picasso az *Avignoni kisasszonyok* című képet; meghal Savanyú Jóska bakonyi betyár, valamint Dmitrij Mengyelejev, a periódusos rendszer megalkotója. Mikor?",
+    "options": [
+      "1886",
+      "1919",
+      "1938",
+      "1907"
+    ],
+    "answer": 3,
+    "expl": "Ezek az események 1907-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 1,
+    "question": "🎄 Melyik fűszer a mézeskalács elengedhetetlen és legjellegzetesebb összetevője?",
+    "options": [
+      "gyömbér",
+      "kömény",
+      "feketebors",
+      "fűszerpaprika"
+    ],
+    "answer": 0,
+    "expl": "Bár a mézeskalács fűszerkeverékben van fahéj és szegfűszeg is, az angolszász területeken konkrétan „gyömbérkenyérnek” (gingerbread) hívják ezt az ünnepi édességet.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 2,
+    "question": "Kicsoda Baba Jaga?",
+    "options": [
+      "iszlám vallási vezető",
+      "indiai nagymogul",
+      "az Ezeregyéjszaka alakja",
+      "az orosz népmesék boszorkánya"
+    ],
+    "answer": 3,
+    "expl": "Baba Jaga az orosz népmesék boszorkánya.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 3,
+    "question": "Melyik földtörténeti korban élünk jelenleg?",
+    "options": [
+      "devonban",
+      "jurában",
+      "kvarterben",
+      "tercierben"
+    ],
+    "answer": 2,
+    "expl": "Jelenleg a kvarter (negyedidőszak) földtörténeti korban élünk.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 4,
+    "question": "Mi Libanon fővárosa?",
+    "options": [
+      "Jereván",
+      "Teherán",
+      "Damaszkusz",
+      "Bejrút"
+    ],
+    "answer": 3,
+    "expl": "Libanon fővárosa Bejrút.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 5,
+    "question": "Mi ellen nem véd a di-per-te oltás?",
+    "options": [
+      "szamárköhögés",
+      "torokgyík",
+      "merevgörcs",
+      "gyermekbénulás"
+    ],
+    "answer": 3,
+    "expl": "A di-per-te oltás gyermekbénulás ellen nem véd.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 6,
+    "question": "Kinek a felesége volt Saskia?",
+    "options": [
+      "I. Napóleoné",
+      "Brechté",
+      "Wagneré",
+      "Rembrandté"
+    ],
+    "answer": 3,
+    "expl": "Saskia van Uylenburgh (1612–1642) Rembrandt van Rijn festő felesége volt. Élete során ő volt a modellje néhány festményéhez, rajzához és rézkarcához.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 7,
+    "question": "Melyik ókori várost rombolták le és hintették be sóval?",
+    "options": [
+      "Babilónt",
+      "Konstantinápolyt",
+      "Karthagót",
+      "Ninivét"
+    ],
+    "answer": 2,
+    "expl": "Karthagót hintette be sóval a pun háborúban győztes római sereg.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 8,
+    "question": "Mi a címe Erkel Ferenc vígoperájának?",
+    "options": [
+      "Sarolta",
+      "A vízhordó",
+      "A tenger",
+      "A bűvös szekrény"
+    ],
+    "answer": 0,
+    "expl": "Erkel Ferenc egyetlen vígoperája a *Sarolta*.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 9,
+    "question": "Ki volt a nagybányai művésztelep alapítója?",
+    "options": [
+      "Glatz Oszkár",
+      "Hollósy Simon",
+      "Ferenczy Károly",
+      "Bernáth Aurél"
+    ],
+    "answer": 1,
+    "expl": "Hollósy Simon alapította a nagybányai művésztelepet.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-02",
+    "id": 10,
+    "question": "Ugandában Idi Amin kerül hatalomra; a Szovjetunióban elhunyt Rákosi Mátyás; kikiáltják Banglades függetlenségét; a szovjetek fellövik a világ legelső űrállomását (Szaljut–1); az Egyesült Államokban betiltják a cigarettareklámokat a televíziókban; a mozikban bemutatják Makk Károly mesterművét, a *Szerelem* című filmet. Mikor?",
+    "options": [
+      "1957",
+      "1963",
+      "1971",
+      "1979"
+    ],
+    "answer": 2,
+    "expl": "1971-ben történtek a felsorolt események.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 1,
+    "question": "🎄 Melyik híres balettet szokták a világ szinte minden operaházában műsorra tűzni karácsonykor?",
+    "options": [
+      "A diótörő",
+      "A hattyúk tava",
+      "Giselle",
+      "Csipkerózsika"
+    ],
+    "answer": 0,
+    "expl": "Csajkovszkij varázslatos balettje, *A diótörő* E. T. A. Hoffmann meséje alapján készült, és a története szenteste, a karácsonyfa alatt játszódik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 2,
+    "question": "Melyik vitamin hiánya okozza a beriberit?",
+    "options": [
+      "A-vitamin",
+      "B1-vitamin",
+      "C-vitamin",
+      "D-vitamin"
+    ],
+    "answer": 1,
+    "expl": "A beriberit a B1-vitamin hiánya okozza.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 3,
+    "question": "Melyik országban van a legtöbb világörökségi helyszín?",
+    "options": [
+      "Olaszország",
+      "Görögország",
+      "Egyiptom",
+      "Kína"
+    ],
+    "answer": 0,
+    "expl": "A legtöbb világörökségi helyszín (60, 2025) Olaszországban található.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 4,
+    "question": "Hogyan nevezik az Ausztráliában őshonos elvadult házikutyákat?",
+    "options": [
+      "coyote",
+      "dingó",
+      "rimberfarkas",
+      "rattler"
+    ],
+    "answer": 1,
+    "expl": "Az Ausztráliában őshonos elvadult házikutyák a dingók.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 5,
+    "question": "Hol rendezték az első téli olimpiát?",
+    "options": [
+      "Innsbruckban",
+      "Lake Placidben",
+      "Chamonix-ban",
+      "St. Moritz-ban"
+    ],
+    "answer": 2,
+    "expl": "Az első téli olimpiát Chamonix-ban rendezték.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 6,
+    "question": "Mi Magyarország második legnagyobb lélekszámú települése?",
+    "options": [
+      "Győr",
+      "Szeged",
+      "Debrecen",
+      "Pécs"
+    ],
+    "answer": 2,
+    "expl": "Hajdú-Bihar megye székelye, Debrecen a második legtöbb lakosú városunk.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 7,
+    "question": "Hogyan nevezték a törökök Nádasdy Ferenc hadvezérünket?",
+    "options": [
+      "Fekete bég",
+      "Szkander bég",
+      "Bali bég",
+      "Iskender bég"
+    ],
+    "answer": 0,
+    "expl": "A törökverő hadvezérünket Fekete bégnek nevezték.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 8,
+    "question": "Miből készül a tahini néven ismert közel-keleti ízesítő?",
+    "options": [
+      "datolya",
+      "szezámmag",
+      "mák",
+      "gyömbér"
+    ],
+    "answer": 1,
+    "expl": "A tahini, a közel-keleti konyha egyik alapíze pörkölt szezámmagból készül.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 9,
+    "question": "Melyik film végződik a következő mondattal: „Mindig utáltam a vizet, csak tudnám, miért”?",
+    "options": [
+      "Vízivilág",
+      "A cápa",
+      "Titanic",
+      "A kis hableány"
+    ],
+    "answer": 1,
+    "expl": "Steven Spielberg 1975-ben bemutatott filmjének *A cápa* (eredetileg: Jaws) című filmjének utolsó mondata.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-03",
+    "id": 10,
+    "question": "Elfogadják a II. törvénycikket, amellyel a magyar nyelv hivatalos államnyelvvé válik a latin helyett; Erkel Ferenc megzenésíti Kölcsey Ferenc Himnuszát; megjelenik Petőfi Sándor *A helység kalapácsa* című vígeposza; Karl Marx és Friedrich Engels Párizsban megkezdik életre szóló együttműködésüket; idősebb Alexandre Dumas megjelenteti *A három testőr* című világhírű regényét. Mikor?",
+    "options": [
+      "1810",
+      "1844",
+      "1880",
+      "1852"
+    ],
+    "answer": 1,
+    "expl": "1844-ben történtek ezek az események.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 1,
+    "question": "🎄 Melyik Jézus születéséről ismert város Budapest testvérvárosa?",
+    "options": [
+      "Názáret",
+      "Jerikó",
+      "Betlehem",
+      "Kána"
+    ],
+    "answer": 2,
+    "expl": "Betlehem a keresztény hagyomány szerint Jézus szülőhelye, és Budapest egyik testvérvárosa.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 2,
+    "question": "Kinek a tervei alapján épült Országház?",
+    "options": [
+      "Schulek Frigyes",
+      "Pollack Mihály",
+      "Ybl Miklós",
+      "Steindl Imre"
+    ],
+    "answer": 3,
+    "expl": "Az 1881-ben kiírt pályázatot Steindl Imre „Alkotmány I.” neogótikus hatású épületterve nyerte.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 3,
+    "question": "Hogy nevezzük a tiszta vizű hegyi tavakat?",
+    "options": [
+      "morotva",
+      "tengerszem",
+      "gleccser",
+      "fjord"
+    ],
+    "answer": 1,
+    "expl": "A tengerszem hegységekben kialakuló, általában kisebb állóvíz, nincs sok köze a tengerekhez, azokkal legfeljebb csak lefolyással kapcsolódó tó.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 4,
+    "question": "Melyik madár másik elnevezése a vasorrú pinty?",
+    "options": [
+      "meggyvágó",
+      "rózsás pirók",
+      "kenderike",
+      "korzikai pinty"
+    ],
+    "answer": 0,
+    "expl": "Meggyvágó, magvágó pinty: nagy és erős csőrével képes feltörni még a legkeményebb magvakat is, kevés más madárfaj képes erre.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 5,
+    "question": "Melyik mediterrán szigeten található a Ħaġar Qim templom?",
+    "options": [
+      "Szardínia",
+      "Ciprus",
+      "Málta",
+      "Rodosz"
+    ],
+    "answer": 2,
+    "expl": "Ħaġar Qim egy újkőkorszaki megalitikus templomegyüttes romja Máltán.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 6,
+    "question": "Kinek a nevét viseli a legnagyobb franciaországi teniszverseny?",
+    "options": [
+      "repülőgép-pilótának",
+      "teniszezőnek",
+      "államférfinak",
+      "tábornoknak"
+    ],
+    "answer": 0,
+    "expl": "Repülőgép-pilótának: Roland Garrosnak, a Földközi-tenger első átrepülőjének nevét viseli a legnagyobb franciaországi teniszverseny.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 7,
+    "question": "Melyik a világ leghosszabb szárazföldi hegyvonulata?",
+    "options": [
+      "Alpok",
+      "Sziklás-hegység",
+      "Himalája",
+      "Andok"
+    ],
+    "answer": 3,
+    "expl": "Az Andok 7000 kilométer hosszú hegyvonulat Dél-Amerika nyugati partja mentén.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 8,
+    "question": "Mi a neve Mozart *Don Giovanni* operájában a főhős szolgájának?",
+    "options": [
+      "Radames",
+      "Vespone",
+      "Leporello",
+      "Masetto"
+    ],
+    "answer": 2,
+    "expl": "A *Don Giovanni* operája a világ legismertebb zeneműje, és a főhős szolgája Leporello. Nevéből származik a magyar leporelló szó is, mert az általa előhúzott, harmonikaszerűen hajtogatott névsor a mai leporellókhoz hasonlított.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 9,
+    "question": "Melyik személy nem tartozik a nyolc közé, akiknek a Amerikai Egyesült Államok Kongresszusa tiszteletbeli amerikai állampolgárságot adott?",
+    "options": [
+      "Raoul Wallenberg",
+      "Teréz anya",
+      "Winston Churchill",
+      "Nelson Mandela"
+    ],
+    "answer": 3,
+    "expl": "Az *Egyesült Államok tiszteletbeli polgára* címet nyolcszor ítélték meg a Kongresszus törvényével vagy az elnök által kiadott kihirdetéssel a következőknek: Winston Churchill, Raoul Wallenberg, William Penn, Hannah Callowhill Penn, Teréz anya, Lafayette márki, Casimir Pulaski, Bernardo de Gálvez. A Nobel-békedíjas Mandela, a szabadság és az egyenlőség jelképe, nem kapta meg ezt a címet.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-04",
+    "id": 10,
+   "question": "Meghal Karl May, a Winnetou-könyvek szerzője; első útján jéghegynek ütközik és elsüllyed a világ legnagyobb utasszállítója, a Titanic; kitör az első Balkán-háború; Budapesten a szociáldemokraták által szervezett tüntetés véres összecsapásokba torkollik, ez a „vérvörös csütörtök”. Mikor?",
+    "options": ["1912", "1869", "1928", "1937"],
+    "answer": 0,
+    "expl": "Ezek az események 1912-ben történtek",  
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 1,
+    "question": "🎄 Milyen figurát formáz a hagyományos karácsonyi sütemény, a skót shortbread vagy a skandináv mézes kekszek nagy része?",
+    "options": [
+      "hóember",
+      "rénszarvas",
+      "karácsonyi angyal",
+      "emberke"
+    ],
+    "answer": 3,
+    "expl": "A fűszeres emberke figurák sütése egészen I. Erzsébet angol királynő udvaráig nyúlik vissza, aki a fontos vendégeinek saját magukra hasonlító mézeskalács alakokat készíttetett.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 2,
+    "question": "Mit jelent a „W” betű George W. Bush volt amerikai elnök nevében?",
+    "options": [
+      "William",
+      "Walker",
+      "Wallace",
+      "Walt"
+    ],
+    "answer": 1,
+    "expl": "George Walker Bush, az Egyesült Államok 43. elnöke (2001–2009)",
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 3,
+    "question": "Melyik évben lépett az ember utoljára a Holdra?",
+    "options": [
+      "1985",
+      "1972",
+      "1969",
+      "2002"
+    ],
+    "answer": 1,
+    "expl": "Az Apollo–17 űrhajó szállt le 1972. december 11-én utoljára a Holdra.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 4,
+    "question": "Mi a jelentése a monszun arab szónak?",
+    "options": [
+      "esőt hozó",
+      "évszak",
+      "vihar",
+      "tengeri szél"
+    ],
+    "answer": 1,
+    "expl": "A monszun szó az arab mauszin szóból származik és évszakot jelent.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 5,
+    "question": "Mit tanulmányoz a szeizmológus?",
+    "options": [
+      "barlangokat",
+      "sejtosztódást",
+      "vallási jelenségeket",
+      "földrengéseket"
+    ],
+    "answer": 3,
+    "expl": "A szeizmológus a földrengések vizsgálatával foglalkozik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 6,
+    "question": "Melyik tó felszíni területe a legnagyobb?",
+    "options": [
+      "a Balaton",
+      "a Boden-tó",
+      "a Fertő tó",
+      "a Genfi-tó"
+    ],
+    "answer": 0,
+    "expl": "A Balaton felszíni területe 600 km².",
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 7,
+    "question": "Mi a radioaktivitás SI-mértékegysége?",
+    "options": [
+      "curie",
+      "becquerel",
+      "farad",
+      "weber"
+    ],
+    "answer": 1,
+    "expl": "Az elnevezés Henri Becquerel francia fizikus nevéből származik, aki 1903-ban megosztott Nobel-díjat kapott Pierre és Marie Curie-vel, elismerve ezzel a radioaktivitás felfedezése terén tett munkájukat.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 8,
+    "question": "Kiről szólt az 1980-as *Dühöngő bika* című életrajzi film?",
+    "options": [
+      "Muhammad Ali",
+      "Rocky Marciano",
+      "Jake LaMotta",
+      "Joe Frazier"
+    ],
+    "answer": 2,
+    "expl": "A Dühöngő bika (eredeti cím: Raging Bull) Jake LaMotta bokszoló 1970-es, hasonló című visszaemlékezésein alapszik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 9,
+    "question": "Hogyan nevezik a dél-amerikai száraz, füves pusztaságait indián eredetű szóval?",
+    "options": [
+      "pampa",
+      "szavanna",
+      "préri",
+      "sztyepp"
+    ],
+    "answer": 0,
+    "expl": "Dél-Amerika száraz, füves síkságainak indián eredetű neve a pampa.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-05",
+    "id": 10,
+    "question": "Budapesten átadják a Ferenc József hidat (a mai Szabadság hidat); Párizsban megnyitják a II. nyári olimpiai játékokat a világkiállítással egy időben, ahol Bauer Rudolf diszkoszvetésben magyar aranyérmet szerez; Kínában tetőfokára hág a külföldiek elleni boxerlázadás; Sigmund Freud megjelenteti az *Álomfejtés* című alapművét; bemutatják a Michelin-kalauz első kiadását. Mikor?",
+    "options": [
+      "1890",
+      "1900",
+      "1910",
+      "1920"
+    ],
+    "answer": 1,
+    "expl": "1900-ban történtek ezek az események.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 1,
+    "question": "🎄 Kivel készítette *Boldog Karácsonyt!* (Merry Christmas) című dalát Ed Sheeran?",
+    "options": [
+      "Tom Jones",
+      "Rod Stewart",
+      "Elton John",
+      "Chris de Burgh"
+    ],
+    "answer": 2,
+    "expl": "A *Boldog Karácsonyt!* (Merry Christmas) Ed Sheeran és Elton John közös karácsonyi dala. A dalból származó összes bevételt jótékonysági célra fordították.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 2,
+    "question": "Mikor van az Aprószentek napja?",
+    "options": [
+      "december 24-én",
+      "december 28-án",
+      "január 6-án",
+      "december 4-én"
+    ],
+    "answer": 1,
+    "expl": "A keresztény hagyomány szerint Heródes által lemészároltatott betlehemi kisgyermekek emléknapja december 28-án van.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 3,
+    "question": "Milyen állat a tajpán?",
+    "options": [
+      "kígyó",
+      "pillangó",
+      "ragadozó",
+      "hal"
+    ],
+    "answer": 0,
+    "expl": "A tajpán Ausztráliában honos mérges kígyó.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 4,
+    "question": "Melyik elbeszéléskötettel aratta első irodalmi sikerét Mikszáth Kálmán?",
+    "options": [
+      "A két koldusdiák",
+      "A beszélő köntös",
+      "Tót atyafiak",
+      "Jó palócok"
+    ],
+    "answer": 2,
+    "expl": "Mikszáthnak az 1881-ben megjelent a *Tót atyafiak* novelláskötete hozta meg a várt sikert.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 5,
+    "question": "Mi a gardénia?",
+    "options": [
+      "ablakfüggöny",
+      "dísz- és szobanövény",
+      "kerti ünnepség",
+      "helyőrség"
+    ],
+    "answer": 1,
+    "expl": "Forró égövi növény, nálunk cserepes dísz- és szobanövény, Garden skót orvos-botanikus után.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 6,
+    "question": "Melyik földrészen található a Kilimandzsáró?",
+    "options": [
+      "Afrika",
+      "Ázsia",
+      "Dél-Amerika",
+      "Ausztrália"
+    ],
+    "answer": 0,
+    "expl": "A Kilimandzsáró Afrikában, Tanzániában található, legmagasabb pomtja az Uhuru-csúcs 5895 m magas.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 7,
+    "question": "Melyik a legkisebb az alábbi időegységek közül?",
+    "options": [
+      "mikroszekundum",
+      "nanoszekundum",
+      "pikoszekundum",
+      "milliszekundum"
+    ],
+    "answer": 2,
+    "expl": "A legkisebb időegység a felsoroltak közül a pikoszekundum. A milliszekundum a másodperc ezredrésze (10<sup>-3</sup>), a mikroszekundum a másodperc milliomodrésze (10<sup>-6</sup>), a nanoszekundum a másodperc milliárdodrésze (10<sup>-9</sup>), a pikoszekundum a másodperc billiomodrésze (10<sup>-12</sup>)",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 8,
+    "question": "Melyik bolygó forog a Naprendszerben a leglassabban és retrográd (óramutató járásával megegyező) irányban?",
+    "options": [
+      "Vénusz",
+      "Mars",
+      "Szaturnusz",
+      "Jupiter"
+    ],
+    "answer": 0,
+    "expl": "A Vénusz hamarabb kerüli meg a Napot, mint hogy megfordulna a saját tengelye körül, azaz egy vénuszi nap 243 napig tart, egy év pedig 224,7-ig. A csillagászok feltételezik, hogy évmilliárdokkal ezelőtt egy kisbolygó becsapódása billenthette ki a keringési pályájáról.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 9,
+    "question": "Ki volt Iván Szergejevics Turgenyev?",
+    "options": [
+      "űrhajós",
+      "drámaíró, költő",
+      "feltaláló",
+      "olimpiai bajnok sportoló"
+    ],
+    "answer": 1,
+    "expl": "Iván Szergejevics Turgenyev (1818–1883) orosz író, drámaíró, költő, műfordító volt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-06",
+    "id": 10,
+    "question": "Magyarország hivatalosan benyújtja csatlakozási kérelmét az Európai Unióhoz; Nelson Mandelát választják Dél-Afrika első fekete bőrű elnökévé; átadják a Csatorna-alagutat (Csalagút) Anglia és Franciaország között; a San Marinó-i Formula–1-es futamon halálos balesetet szenved Ayrton Senna. Mikor?",
+    "options": [
+      "1988",
+      "1980",
+      "1994",
+      "1999"
+    ],
+    "answer": 2,
+    "expl": "1994-ben történtek ezek az események",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 1,
+    "question": "🎄 Brunszvik Teréz grófnő nemcsak az első hazai kisdedóvót hozta létre, hanem valami mást is elsőként honosított meg nálunk. Mit?",
+    "options": [
+      "adventi koszorút",
+      "beiglit",
+      "szaloncukrot",
+      "karácsonyfát"
+    ],
+    "answer": 3,
+    "expl": "Brunszvik Teréz nevéhez nemcsak az első magyarországi kisdedóvó fűződik. A feljegyzések szerint ő állította fel az első karácsonyfát Magyarországon, Martonvásáron, az 1820-as években.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 2,
+    "question": "A labdarúgás (FIFA) irányelvei szerint egy csapatban hány játékosnak kell legalább a pályán lennie ahhoz, hogy a mérkőzés folytatódhasson?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "expl": "A FIFA irányelvei szerint egy csapatban legalább 7 játékosnak kell a pályán lennie ahhoz, hogy a mérkőzés folytatódhasson.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 3,
+    "question": "Kinek a regénye *A törökfejes kopja*?",
+    "options": [
+      "Móra Ferenc",
+      "Gárdonyi Géza",
+      "Jókai Mór",
+      "Kolozsvári Grandpierre Emil"
+    ],
+    "answer": 3,
+    "expl": "*A törökfejes kopja* Kolozsvári Grandpierre Emil (1907–1992) 1955-ös történelmi regénye.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 4,
+    "question": "Melyik bolygó van Naprendszerünkben a legközelebb a Naphoz?",
+    "options": [
+      "Vénusz",
+      "Mars",
+      "Merkúr",
+      "Uránusz"
+    ],
+    "answer": 2,
+    "expl": "Naprendszerünkben a Naphoz legközelebbi bolygó a Merkúr.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 5,
+    "question": "Mi a francia „cavalier” szó jelentése?",
+    "options": [
+      "kard, szablya",
+      "lovas, lovag",
+      "csata, ütközet",
+      "merész, vakmerő"
+    ],
+    "answer": 1,
+    "expl": "A cavalíer szó jelentése lovag, lovas, lovas katona, akinek fő jellemzője a bátor és ügyes harctéri teljesítmény. Idővel  udvarló vagy hölgyfaló férfire is utalt, hangsúlyozva annak lovagiasságát.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 6,
+    "question": "Mi a hőmérséklet SI-mértékegysége?",
+    "options": [
+      "Réaumur-fok",
+      "Kelvin",
+      "Celsius-fok",
+      "Fahrenheit-fok"
+    ],
+    "answer": 1,
+    "expl": "A hőmérséklet SI-mértékegysége a Kelvin.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 7,
+    "question": "Melyik budapesti városrész NEM Budán található?",
+    "options": [
+      "Vizafogó",
+      "Vérhalom",
+      "Tabán",
+      "Kaszásdűlő"
+    ],
+    "answer": 0,
+    "expl": "A Vizafogó Budapest XIII. kerületének része.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 8,
+    "question": "Melyik ország császára volt Ferdinánd Miksa?",
+    "options": [
+      "Spanyolország",
+      "Osztrák–Magyar Monarchia",
+      "Mexikó",
+      "Poroszország"
+    ],
+    "answer": 2,
+    "expl": "Ferdinánd Miksa 1864-ben lett I. Miksa néven a második Mexikói Császárság uralkodója, de 1867-ben megbuktatták kormányát, majd elfogták és hadbíróság elé állították, amely hazaárulás vádjával halálra ítélte és kivégezte.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 9,
+    "question": "Hol található a Nagy Szent Bernát-hágó?",
+    "options": [
+      "Ausztria és Svájc között",
+      "Franciaország és Olaszország között",
+      "Franciaország és Spanyolország között",
+      "Svájc és Olaszország között"
+    ],
+    "answer": 3,
+    "expl": "A Nagy Szent Bernát-hágó Svájc és Olaszország között fekszik, a Kis Szent Bernát-hágó Franciaországot és Olaszországot köti össze.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-07",
+    "id": 10,
+    "question": "Louis Blériot francia mérnök repülőgépével elsőként repüli át a La Manche csatornát, majd ősszel Budapestre látogat; Robert Peary amerikai felfedező eléri az Északi-sarkot; Budapesten megkezdődik a rendszeres, menetleveles taxiközlekedés; Selma Lagerlöf irodalmi Nobel-díjat kap; bemutatják Molnár Ferenc *Liliom* című színművét, Ady Endre megírja *A föl-földobott kő* című versét, megjelenik Móricz Zsigmond *Hét krajcár* című novelláskötete. Mikor?",
+    "options": [
+      "1889",
+      "1900",
+      "1919",
+      "1909"
+    ],
+    "answer": 3,
+    "expl": "Ezek az események 1909-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 1,
+    "question": "🎄 Melyik magyar költő a szerzője a következő versrészletnek?",
+    "quote": "Karácsonyi rege<br>Ha valóra válna,<br>Igazi boldogság<br>Szállna a világra",
+    "options": [
+      "Ady Endre",
+      "József Attila",
+      "Petőfi Sándor",
+      "Weöres Sándor"
+    ],
+    "answer": 0,
+    "expl": "Ady Endre: Karácsony",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 2,
+    "question": "Melyik brit miniszterelnök üzent hadat Németországnak 1939 szeptemberében?",
+    "options": [
+      "Winston Churchill",
+      "Neville Chamberlain",
+      "Stanley Baldwin",
+      "Clement Attlee"
+    ],
+    "answer": 1,
+    "expl": "1939 szeptemberében a brit miniszterelnök Neville Chamberlain volt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 3,
+    "question": "Melyik városban őrzi emlékét szobor Szent Gellért püspöknek?",
+    "options": [
+      "Székesfehérváron",
+      "Budapesten",
+      "Győrben",
+      "Veszprémben"
+    ],
+    "answer": 1,
+    "expl": "Szent Gellért püspök szobra Budapest I. és XI. kerületének határán, a budai oldalon, a Gellért-hegy oldalában helyezkedik el.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 4,
+    "question": "Melyik opera NEM szerepel Giacomo Puccini Triptichonjában?",
+    "options": [
+      "A Nyugat lánya",
+      "az Angelica nővér",
+      "A köpeny",
+      "Gianni Schicchi"
+    ],
+    "answer": 0,
+    "expl": "A Triptichon (Il trittico) Giacomo Puccini három <strong>egyfelvonásos</strong> operából álló sorozat. A sorozat darabjai: A köpeny, Angelica nővér, Gianni Schicchi. A szerző arra törekedett, hogy a három mű mindig együtt kerüljön bemutatásra, de gyakori, hogy egyszerre csak egy vagy két operát adnak elő.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 5,
+    "question": "Melyik növényt ismerjük passiógyümölcs néven is?",
+    "options": [
+      "karambola",
+      "maracuja",
+      "papaja",
+      "licsi"
+    ],
+    "answer": 1,
+    "expl": "A Dél-Amerikából származó trópusi, szubtrópusi éghajlaton termesztett maracuja másik neve passiógyümölcs.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 6,
+    "question": "Mi volt a neve a lókupec elpusztult lovának az *Indul a bakterház* című filmben?",
+    "options": [
+      "Lali",
+      "Fakó",
+      "Sanyi",
+      "Guszti"
+    ],
+    "answer": 2,
+    "expl": "az *Indul a bakterház* című filmben a lókupec elpusztult lovának neve Sanyi volt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 7,
+    "question": "Melyik úszásnemben úszik a vegyes váltó utolsó versenyzője?",
+    "options": [
+      "pillangóúszás",
+      "gyorsúszás",
+      "hátúszás",
+      "mellúszás"
+    ],
+    "answer": 1,
+    "expl": "A vegyes váltó utolsó versenyzője gyorsúszásban úszik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 8,
+    "question": "Hol él a jaguár?",
+    "options": [
+      "Észak-Amerikában",
+      "Ázsiában",
+      "Közép- és Dél-Amerikában",
+      "Afrikában"
+    ],
+    "answer": 2,
+    "expl": "A jaguár (Panthera onoa) természetes élőhelye Közép- és Dél-Amerika trópusi esőerdőiben, szavannáin és mocsaraiban található meg.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 9,
+    "question": "Hol rendezték meg az első világkiállítást?",
+    "options": [
+      "Londonban",
+      "Párizsban",
+      "New York-ban",
+      "Berlinben"
+    ],
+    "answer": 0,
+    "expl": "Viktória királynő 1851. május 1-jén Londonban nyitotta meg a Nagy Kiállításnak nevezett első világkiállítást.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-08",
+    "id": 10,
+    "question": "A nemzetgyűlés kikiáltja a második Magyar Köztársaságot; a háború utáni hiperinfláció megfékezésére bevezetik a mai napig használt forintot; az Egyesült Államokban bemutatják az ENIAC-ot, a világ első teljesen elektronikus digitális számítógépét; megkezdődnek a nürnbergi perekben halálra ítélt főbűnösök ítélet-végrehajtásai. Mikor?",
+    "options": [
+      "1939",
+      "1946",
+      "1953",
+      "1959"
+    ],
+    "answer": 1,
+    "expl": "Ezek az események 1946-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 1,
+    "question": "🎄 Mióta állítják fel az Ország Karácsonyfáját a Parlament előtti Kossuth téren?",
+    "options": [
+      "1989 óta",
+      "1995 óta",
+      "1945 óta",
+      "2000 óta"
+    ],
+    "answer": 1,
+    "expl": "Az Ország Karácsonyfája 1995 óta áll a Kossuth téren. Korábban az Országház kupolacsarnokában kapott helyet.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 2,
+    "question": "Hányadik században élt Tintoretto?",
+    "options": [
+      "XIV.",
+      "XV.",
+      "XVI.",
+      "XVII."
+    ],
+    "answer": 2,
+    "expl": "Tintoretto a XVI. században élt (1518–1594).",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 3,
+    "question": "Rodostónak mi a jelenlegi neve?",
+    "options": [
+      "Edirne",
+      "Opatija",
+      "Tekirdag",
+      "Luxor"
+    ],
+    "answer": 2,
+    "expl": "Rodostó török neve Tekirdag.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 4,
+    "question": "Melyik Victor Hugo-mű szereplője Jean Valjean?",
+    "options": [
+      "A király mulat",
+      "A párizsi Notre-Dame",
+      "Nyomorultak",
+      "A nevető ember"
+    ],
+    "answer": 2,
+    "expl": "Jean Valjean a *Nyomorultak* Victor Hugo-mű főszereplője.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 5,
+    "question": "Melyik állat jelzi a hiedelem szerint Amerikában a tél végét?",
+    "options": [
+      "szkunk",
+      "mormota",
+      "borz",
+      "hiúz"
+    ],
+    "answer": 1,
+    "expl": "A tél végét az Egyesült Államokban a mormota jelzi, Magyarországon pedig a medve. A hiedelem szerint a mormota a tavasz közeledtére utal, a medve a téli időjárás alakulását jósolja meg.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 6,
+    "question": "Melyik ország NEM volt tagja a Szent Szövetségnek?",
+    "options": [
+      "Habsburg Birodalom",
+      "Nagy-Britannia",
+      "Oroszország",
+      "Poroszország"
+    ],
+    "answer": 1,
+    "expl": "A Szent Szövetség a napóleoni háborúk után I. Sándor orosz cár, I. Ferenc osztrák császár és magyar király és III. Frigyes Vilmos porosz király által Párizsban megkötött politikai és katonai szövetség volt, Nagy-Britannia nem volt a tagja.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 7,
+    "question": "Melyik hangszer virtuóza volt Paganini?",
+    "options": [
+      "zongora",
+      "cselló",
+      "hegedű",
+      "gordonka"
+    ],
+    "answer": 2,
+    "expl": "Niccolò Paganini (1782–1840) itáliai hegedűvirtuóz volt, az ördög hegedűsének is nevezték.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 8,
+    "question": "Kinek a művében szerepel a híres orrmonológ?",
+    "options": [
+      "Gogol",
+      "Rostand",
+      "Shaw",
+      "Balzac"
+    ],
+    "answer": 1,
+    "expl": "Edmond Rostand (1868–1918) francia költő, drámaíró *Cyrano de Bergerac* című művében hangzik el az orrmonológ.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 9,
+    "question": "Hány játékossal lép pályára egy röplabdacsapat?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "expl": "A röplabdát két, hat-hat főből álló, egymástól egy magas hálóval elválasztott csapat játssza.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-09",
+    "id": 10,
+    "question": "Megszűnik a Varsói Szerződés katonai szervezete és a KGST; hivatalosan elhagyja Magyarország területét az utolsó szovjet katona, Viktor Silov altábornagy; meghal Freddie Mercury, a Queen legendás frontembere; a lakosság szavazata alapján megalakul a független Ukrajna; Tim Berners-Lee nyilvánossá teszi a World Wide Web (WWW) projektet a nagyközönség számára. Mikor?",
+    "options": [
+      "1989",
+      "1990",
+      "1991",
+      "1995"
+    ],
+    "answer": 2,
+    "expl": "Ezek az események 1991-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 1,
+    "question": "🎄 Egy alpesi legenda szerint melyik virág sarjadt a földre hullott betlehemi csillag nyomán?",
+    "options": [
+      "havasi gyopár",
+      "alpesi ciklámen",
+      "enzian",
+      "havasi őszirózsa"
+    ],
+    "answer": 0,
+    "expl": "Az alpesi néphagyomány szerint a havasi gyopár a földre hullott betlehemi csillag nyomán nőtt ki. A virág emiatt a tisztaság és a karácsonyi csoda egyik jelképe lett.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 2,
+    "question": "Mi a metil-alkohol köznyelvi neve?",
+    "options": [
+      "kvasz",
+      "borszesz",
+      "faszesz",
+      "fuzli"
+    ],
+    "answer": 2,
+    "expl": "A metil-alkohol köznyelvi neve a faszesz (CH<sub>3</sub>OH).",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 3,
+    "question": "Melyik hónap első hétfőjét követő első kedden kerülnek megrendezésre az amerikai elnökválasztások?",
+    "options": [
+      "március",
+      "május",
+      "szeptember",
+      "november"
+    ],
+    "answer": 3,
+    "expl": "Minden államban egységesen, az előző elnök- és alelnökválasztást követő negyedik évben, a november első hétfőjét követő kedden történik. (Ha ez a dátum november elseje lenne, a választásra november 8-án kerül sor.)",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 4,
+    "question": "Milyen néven ismerjük Enrique José Martín Moralest?",
+    "options": [
+      "Jon Secada",
+      "Ricky Martin",
+      "Tiziano Ferro",
+      "Miguel Bosé"
+    ],
+    "answer": 1,
+    "expl": "Ricky Martin Puerto Ricó-i énekes születési neve Enrique José Martín Morales.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 5,
+    "question": "Melyik a világ legmagasabb vízesése?",
+    "options": [
+      "Yumbilla-vízes",
+      "Niagara-vízesés",
+      "Viktória-vízesés",
+      "Angel-vízesés"
+    ],
+    "answer": 3,
+    "expl": "A venezuelai Angel-vízesés a rekorder 979 méterrel (807 + 172 m)",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 6,
+    "question": "Hogyan becézik a sisakos baziliszkuszt különleges képessége miatt?",
+    "options": [
+      "Jézus-gyík",
+      "Mózes-gyík",
+      "Jordán-gyík",
+      "Apostolgyík"
+    ],
+    "answer": 0,
+    "expl": "Jézus-gyíknak becézik, mert megfigyelték, hogy ujjai között bőrhártya segítségével több métert is tud haladni a víz felszínén.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 7,
+    "question": "Hol játszódik a *Szentivánéji álom*, Shakespeare vígjátéka?",
+    "options": [
+      "Bécsben",
+      "Athénban",
+      "Rodoszon",
+      "Krétán"
+    ],
+    "answer": 1,
+    "expl": "A *Szentivánéji álom* című vígjátékot William Shakespeare 1595-ben írta. A mű Szent Iván éjjel játszódik Athénban és egy közeli erdőben.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 8,
+    "question": "Hogyan nevezik Észak-Afrika arab és berber származású muszlimjait?",
+    "options": [
+      "baszk",
+      "mór",
+      "oszmán",
+      "szaracén"
+    ],
+    "answer": 1,
+    "expl": "Észak-Afrika arab–berber őslakója és leszármazottai a mórok.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 9,
+    "question": "Mi volt az eredeti foglalkozása Örkény Istvánnak?",
+    "options": [
+      "gyógyszerész",
+      "orvos",
+      "bankár",
+      "ügyvéd"
+    ],
+    "answer": 0,
+    "expl": "Örkény István (1912–1979) 1934-ben a Pázmány Péter Tudományegyetem gyógyszerész szakán szerzett diplomát.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-10",
+    "id": 10,
+    "question": "Elhunyt Mária Terézia királynő, a trónon fia, a „kalapos királyként” emlegetett II. József követi őt; Nagy-Britannia hadat üzen Hollandiának, amivel kirobban a negyedik angol–holland háború; az Egyesült Államokban Boston központtal megalapítják az Amerikai Művészeti és Tudományos Akadémiát; Pozsonyban megjelenik a legelső magyar nyelvű hírlap, a *Magyar Hírmondó*. Mikor?",
+    "options": [
+      "1780",
+      "1800",
+      "1764",
+      "1795"
+    ],
+    "answer": 0,
+    "expl": "Ezek az események 1780-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 1,
+    "question": "🎄 Melyik karácsonyi regény feldolgozása a *Szellemes karácsony* című film?",
+    "options": [
+      "J.R.R. Tolkien: Karácsonyi levelek",
+      "Dr. Seuss: A Grincs",
+      "Charles Dickens: Karácsonyi ének",
+      "Gogol: Karácsony éjszakája"
+    ],
+    "answer": 2,
+    "expl": "A *Szellemes karácsony* című film Charles Dickens *Karácsonyi ének* regényének feldolgozása.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 2,
+    "question": "Melyik római császárról szólt az a legenda, hogy „hegedült, miközben Róma égett”?",
+    "options": [
+      "Caligula",
+      "Claudius",
+      "Nero",
+      "Augustus"
+    ],
+    "answer": 2,
+    "expl": "Zsarnoki tettei és hírhedt művészi ambíciói révén Nero (Kr. u. 37–68) a legismertebb ókori uralkodók egyike.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 3,
+    "question": "Az izlandi Tambora vulkán 1815-ös kitörése milyen szokatlan globális éghajlati eseményhez vezetett a következő évben?",
+    "options": [
+      "Végtelen esőzés éve",
+      "Nyár nélküli év",
+      "Viharos szelek éve",
+      "Hamuesők éve"
+    ],
+    "answer": 1,
+    "expl": "A hamu több évig a légtérben maradt, meggátolva, hogy a Nap sugarai elérjék a földfelszínt, a következő egy év úgy vonult be a történelembe, mint „az év, amikor nem volt nyár”. Hatása az egész bolygón érezhető volt, milliók éheztek a Föld minden részén.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 4,
+    "question": "Melyik kémiai elem található meg a salétromban?",
+    "options": [
+      "szén",
+      "kálium",
+      "nátrium",
+      "magnézium"
+    ],
+    "answer": 1,
+    "expl": "A salétromban, tudományos nevén a kálium-nitrátban (KNO<sub>3</sub>) a felsoroltak közül a kálium található meg.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 5,
+    "question": "Mi a csillagjegye annak, aki december 1-jén született?",
+    "options": [
+      "skorpió",
+      "bak",
+      "nyilas",
+      "bika"
+    ],
+    "answer": 2,
+    "expl": "Az asztrológia szerint november 23. és december 21. között a nyilas csillagjegy érvényesül.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 6,
+    "question": "Melyik NEM hivatalos nyelve a Bűnügyi Rendőrség Nemzetközi Szervezetének (Interpol)?",
+    "options": [
+      "angol",
+      "francia",
+      "spanyol",
+      "kínai"
+    ],
+    "answer": 3,
+    "expl": "Az Interpol hivatalos nyelvei: angol, francia, spanyol és arab.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 7,
+    "question": "Mi az elektromos áram SI-egysége?",
+    "options": [
+      "volt",
+      "amper",
+      "watt",
+      "ohm"
+    ],
+    "answer": 1,
+    "expl": "az elektromos áram SI-egysége az amper, amelynek jele A. Nevét André-Marie Ampère francia fizikus tiszteletére kapta.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 8,
+    "question": "Melyik vízi útvonalra tervezett Gustave Eiffel zsilipeket?",
+    "options": [
+      "Szuezi-csatorna",
+      "Panama-csatorna",
+      "Korinthoszi-csatorna",
+      "La Manche csatorna"
+    ],
+    "answer": 1,
+    "expl": " A francia Panama-csatorna Társaság bízta meg Eiffelt zsilipek tervezésével. A XIX. század legnagyobb pénzügyi korrupciós botrányaként számon tartott Panama-ügyben először hosszú börtönbüntetést kapott, később érvénytelenítették.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 9,
+    "question": "Mi az orvosi neve a szem ideghártyájának?",
+    "options": [
+      "retina",
+      "macula",
+      "oculus",
+      "coniunctiva"
+    ],
+    "answer": 0,
+    "expl": "A szem belsejében lévő ideghártya a retina.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-11",
+    "id": 10,
+    "question": "Kölcsey Ferenc január 22-én Szatmárcsekén letisztázza a Himnusz kéziratát; a francia királyi hadsereg bevonul Spanyolországba, hogy leverje a liberális forradalmat; James Monroe amerikai elnök meghirdeti a külpolitikai doktrínáját az európai gyarmatosítási törekvések ellen; megszületik Petőfi Sándor és Madách Imre. Mikor?",
+    "options": [
+      "1823",
+      "1801",
+      "1819",
+      "1835"
+    ],
+    "answer": 0,
+    "expl": "Ezek az események 1823-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 1,
+    "question": "🎄 Hol állt a „mindenki karácsonyfája” a két világháború között?",
+    "options": [
+      "a Rókus Kórház előtt",
+      "a Kossuth téren",
+      "a Hősök terén",
+      "a Városligetben"
+    ],
+    "answer": 0,
+    "expl": "A két világháború között a Rókus Kórház előtt állították fel a „mindenki karácsonyfáját”, hogy a szegényebb családok gyermekei is részesei lehessenek az ünnepnek.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 2,
+    "question": "Melyik ázsiai ország volt Lan Szang néven ismert?",
+    "options": [
+      "Vietnam",
+      "Kambodzsa",
+      "Laosz",
+      "Thaiföld"
+    ],
+    "answer": 2,
+    "expl": " Lan Szangot (Lan Xang, magyarul „a millió elefánt”) ma Laoszként (hivatalos nevén Laoszi Népi Demokratikus Köztársaság) ismerjük.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 3,
+    "question": "Hány pontszerző zóna található a hagyományos dartstáblán?",
+    "options": [
+      "62",
+      "82",
+      "102",
+      "122"
+    ],
+    "answer": 0,
+    "expl": "82 pontszerző zóna van a dartstáblán: 20 × 4 + 2",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 4,
+    "question": "Melyik híres építész tervezte a párizsi Louvre múzeum üvegpiramisát?",
+    "options": [
+      "Dominique Perrault",
+      "Le Corbusier",
+      "Édith Girard",
+      "Ieoh Ming Pei"
+    ],
+    "answer": 3,
+    "expl": "Ieoh Ming Pei kínai-amerikai építész tervezte Louvre múzeum üvegpiramisát",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 5,
+    "question": "Mi a Velencei Filmfesztivál fődíja?",
+    "options": [
+      "Arany Pálma",
+      "Arany Oroszlán",
+      "Arany Kagyló",
+      "Arany Medve"
+    ],
+    "answer": 1,
+    "expl": "A Velencei Nemzetközi Filmfesztivál fődíja a Arany Oroszlán",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 6,
+    "question": "Melyik festő életét dolgozza fel *A cédrus* című magyar balett?",
+    "options": [
+      "Barabás Miklós",
+      "Derkovits Gyula",
+      "Csontváry Kosztka Tivadar",
+      "Feszty Árpád"
+    ],
+    "answer": 2,
+    "expl": " Hidas Frigyes–Seregi László balettje Csontváry Kosztka Tivadar művészetéről szól",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 7,
+    "question": "Milyen színű ló szerepel Mándy Iván egyik ifjúsági regényének címében?",
+    "options": [
+      "fakó",
+      "szürke",
+      "fekete",
+      "sárga"
+    ],
+    "answer": 1,
+    "expl": "Mándy Iván a Csutak-sorozat részeként 1959-ben írta a *Csutak és a szürke ló* című regényt, amiből 1961-ben azonos címmel film is készült.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 8,
+    "question": "Melyik állatcsoport petesejtje termékenyül meg az állat testén kívül?",
+    "options": [
+      "madarak",
+      "halak",
+      "hüllők",
+      "rovarok"
+    ],
+    "answer": 1,
+    "expl": "A halak petesejtje termékenyül meg az állat testén kívül",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 9,
+    "question": "Ki vagy mi volt Málta fővárosának névadója?",
+    "options": [
+      "Máltai Lovagrend hajdani nagymestere",
+      "székhelyéül szolgáló középkori erőd",
+      "székhelyéül szolgáló félsziget",
+      "egy középkori máltai uralkodó"
+    ],
+    "answer": 0,
+    "expl": "A város Valletta, Máltai Lovagrend hajdani nagymestere Jean Parisot de La Valette után kapta nevét",
+    "type": "daily"
+  }, {
+    "date": "2026-12-12",
+    "id": 10,
+    "question": "A Szovjetuniót felveszik a Népszövetségbe; Németországban a „hosszú kések éjszakáján” Hitler parancsára meggyilkolják az SA vezetőit; Ausztriában a nemzetiszocialista puccskísérlet során meggyilkolják Engelbert Dollfuß kancellárt; Kínában megkezdődik a kommunisták „hosszú menetelése”; Irene és Frédéric Joliot-Curie felfedezik a mesterséges radioaktivitást. Mikor?",
+    "options": [
+      "1928",
+      "1934",
+      "1938",
+      "1941"
+    ],
+    "answer": 1,
+    "expl": "1934-ben történtek ezek az események.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 1,
+    "question": "🎄 Mi volt a célja a Luca napján végzett tyúktermékenységi varázslatoknak a magyar tanyákon?",
+    "options": [
+      "hogy a tyúkok sok tojást tojjanak",
+      "hogy a róka ne vigye el őket",
+      "hogy ne legyenek betegek",
+      "hogy szebb legyen a tolluk"
+    ],
+    "answer": 0,
+    "expl": "Luca napján a gazdasszonynak sokat kellett ülnie, hogy a tyúkok is jól üljenek a tojásokon. A tyúkokat ilyenkor megpiszkálták és varázsigéket mondtak („Luca, Luca, kity-koty...”), hogy bőséges legyen a tojáshozam.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 2,
+    "question": "🎄 Milyen jóslásra használta a néphagyomány a Luca-pogácsát?",
+    "options": [
+      "a jövendőbeli férj nevének kitalálására",
+      "az időjárás megjósolására",
+      "a halál elkerülésére",
+      "a gazdagság mérésére"
+    ],
+    "answer": 0,
+    "expl": "A sütés előtt a pogácsákba egy-egy cédulára írt férfinevet rejtettek. Amelyik pogácsa sütés közben a legjobban megemelkedett vagy elsőként sült meg, az abban lévő név mutatta meg, ki lesz a lány férje.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 3,
+    "question": "🎄 Milyen bútor faragását kellett elkezdeni a néphagyomány szerint a mai napon?",
+    "options": [
+      "Luca-polc",
+      "Luca-szék",
+      "Luca-asztal",
+      "Luca-komód"
+    ],
+    "answer": 1,
+    "expl": "A hagyomány szerint a Luca-szék készítője az éjféli misén erre ráállva megláthatta, kik a falu boszorkányai.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 4,
+    "question": "Melyik zeneszerző kapta az „orosz Berlioz” nevet?",
+    "options": [
+      "Alekszandr Borogyin",
+      "Szergej Rahmanyinov",
+      "Modeszt Petrovics Muszorgszkij",
+      "Mikhail Glinka"
+    ],
+    "answer": 3,
+    "expl": "Az „orosz Berlioz” nevet Mikhail Glinka (1804–1857) kapta",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 5,
+    "question": "Mivel ötvözik a rezet a bronz előállításához?",
+    "options": [
+      "vas",
+      "ón",
+      "cink",
+      "magnézium"
+    ],
+    "answer": 1,
+    "expl": "A réz és az ón ötvözete a bronz",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 6,
+    "question": "Hol volt a boxerlázadás?",
+    "options": [
+      "Írországban",
+      "Lengyelországban",
+      "Indonéziában",
+      "Kínában"
+    ],
+    "answer": 3,
+    "expl": "Kínában, 1900-ban a külföldiek egyre erősödő hatalma és a terjedő kereszténység ellen",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 7,
+    "question": "Mikor vezették be az eurót Európában?",
+    "options": [
+      "1995",
+      "1999",
+      "2004",
+      "2009"
+    ],
+    "answer": 1,
+    "expl": "Az eurót 1999. január 1-jén vezették be, mint elszámolási pénzt, 1:1 arányban felváltva az európai valutaegységet. Az euróérmék és az euróbankjegyek 2002. január 1-jén kerültek forgalomba.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 8,
+    "question": "Mennyi a háromszög belső szögeinek összege?",
+    "options": [
+      "90 fok",
+      "180 fok",
+      "270 fok",
+      "360 fok"
+    ],
+    "answer": 1,
+    "expl": "A háromszög belső szögeinek összege 180 fok. Ez az alapvető geometriai szabály minden háromszögre igaz, és segít a háromszögek tulajdonságainak megértésében.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 9,
+    "question": "Melyik város volt 1912-ig India fővárosa?",
+    "options": [
+      "Kalkutta",
+      "Bombay",
+      "Colombo",
+      "Agra"
+    ],
+    "answer": 0,
+    "expl": "A Kalkutta fővárost 1912-ben Új-Delhibe helyezték át.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-13",
+    "id": 10,
+    "question": "Bemutatják a mozikban George Lucas első Csillagok háborúja (Star Wars) filmjét; Kádár János hivatalos látogatást tesz Rómában és a Vatikánban, ahol VI. Pál pápa is fogadja; elindul a világűrbe a Voyager–1 és Voyager–2 űrszonda; a Magyar Televízió sugározni kezdi a *Süsü, a sárkány* című bábfilmsorozatot. Mikor?",
+    "options": [
+      "1977",
+      "1969",
+      "1984",
+      "1991"
+    ],
+    "answer": 0,
+    "expl": "Ezek az események 1977-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 1,
+    "question": "🎄 Mit jelent Betlehem városának neve?",
+    "options": [
+      "A kenyér háza",
+      "A remény városa",
+      "A királyok otthona",
+      "A csillag városa"
+    ],
+    "answer": 0,
+    "expl": "A Betlehem név jelentése: a kenyér háza. A város a keresztény hagyomány szerint Jézus születési helye.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 2,
+    "question": "Ki volt a magyar uralkodó az amerikai függetlenségi háború kitörése idején?",
+    "options": [
+      "II. József",
+      "Mária Terézia",
+      "III. Károly",
+      "I. Ferenc"
+    ],
+    "answer": 1,
+    "expl": "Az amerikai függetlenségi háború kitörése idején (1775) Magyarország királynője Mária Terézia volt (1740. október 20.–1780. november 29.)",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 3,
+    "question": "A testünk mely részét vizsgálja a gasztroenterológus orvos?",
+    "options": [
+      "agyunkat",
+      "csontvázunkat",
+      "emésztőrendszerünket",
+      "légzőrendszerünket"
+    ],
+    "answer": 2,
+    "expl": "A gasztroenterológus az egész gyomor-bélrendszer állapotát vizsgálja, beleértve a nyelőcsövet, gyomrot, vékony- és vastagbelet, valamint az emésztéssel szoros kapcsolatban álló szerveket, mint a máj, az epehólyag, az epeutak és a hasnyálmirigy.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 4,
+    "question": "Milyen hőmérsékletű a láva?",
+    "options": [
+      "500–1000 °C",
+      "700–1200 °C",
+      "900–1400 °C",
+      "1200–1600 °C"
+    ],
+    "answer": 1,
+    "expl": "Amikor a föld felszínére ér, a láva hőmérséklete 700 °C és 1200 °C között van",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 5,
+    "question": "Melyik vallás ünnepe a Hanuka?",
+    "options": [
+      "kereszténység",
+      "zsidóság",
+      "hinduizmus",
+      "buddhizmus"
+    ],
+    "answer": 1,
+    "expl": "A Hanuka (héberül „felszentelés”) a zsidó naptár nyolcnapos ünnepe, amely a fények ünnepe. Az ünnepet a Makkabeusok szabadságharcának és a Jeruzsálemi templom újraszentelésének emlékeztet, amely a zsidó vallás diadalát ünnepli.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 6,
+    "question": "Mit jelent a kockás zászló a Forma–1-es autóversenyeken?",
+    "options": [
+      "Veszély a pályán, az előzés nem megengedett",
+      "Verseny vagy edzés azonnali leállítása, várjanak további információra",
+      "Verseny vagy edzés vége",
+      "Lassú, feltehetően műszaki hibás autó halad a szektorban"
+    ],
+    "answer": 2,
+    "expl": "Verseny vagy edzés vége. Figyelmezteti az összes versenyzőt, hogy vissza kell térnie a boxba, miután áthaladt a célvonalon",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 7,
+    "question": "A Bibliában milyen állatot küldött Noé, hogy földet keressen?",
+    "options": [
+      "galambot",
+      "Jézus-gyíkot",
+      "papagájt",
+      "kutyát"
+    ],
+    "answer": 0,
+    "expl": "Amikor a víz apadni kezdett, Noé egy galambot küldött, hogy megtudja, van-e már valahol száraz terület. A galamb a csőrében friss olajággal tért vissza",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 8,
+    "question": "Mit jelent az moderato zenei utasítás?",
+    "options": [
+      "érzelmesen",
+      "mérsékelten",
+      "élénken",
+      "lassan"
+    ],
+    "answer": 1,
+    "expl": "A moderato zenei előadási utasítás; mérsékelt tempóban, mérsékelten gyorsan",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 9,
+    "question": "Melyik két ország között található a világ leghosszabb szárazföldi határa?",
+    "options": [
+      "India-Pakisztán",
+      "USA-Kanada",
+      "Kína-Oroszország",
+      "Chile-Argentína"
+    ],
+    "answer": 1,
+    "expl": "Leghosszabb határ két ország között az Amerikai Egyesült Államok és Kanada: 8891 km",
+    "type": "daily"
+  }, {
+    "date": "2026-12-14",
+    "id": 10,
+    "question": "Brazília kikiáltja a Portugáliától való függetlenségét; Charles Babbage bemutatja a differenciálgép (mechanikus számológép) terveit a Királyi Csillagászati Társaságnak; Jean-François Champollion a rosette-i kő segítségével megfejti a hieroglif írást; tengeri viharban elnyeli a víz Percy Bysshe Shelley angol költőt, és meghal E. T. A. Hoffmann német író. Mikor?",
+    "options": [
+      "1804",
+      "1822",
+      "1849",
+      "1874"
+    ],
+    "answer": 1,
+    "expl": "1822-ben történtek ezek az események.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 1,
+    "question": "🎄 A holland gyerekekhez Szent Miklós, azaz Sinterklaas hagyományosan gőzhajóval érkezik, majd fehér lovon lovagol. Honnan érkezik?",
+    "options": [
+      "Finnországból",
+      "Törökországból",
+      "Spanyolországból",
+      "Svédorszgból"
+    ],
+    "answer": 2,
+    "expl": "A Sinterklaas hagyományosan Spanyolországból érkezik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 2,
+    "question": "Melyik magyar festő volt báró?",
+    "options": [
+      "Lotz Károly",
+      "Benczúr Gyula",
+      "Mányoki Ádám",
+      "Mednyánszky László"
+    ],
+    "answer": 3,
+    "expl": "Báró aranyosmedgyesi Mednyánszky László József Boldizsár Euszták (1852–1919) magyar festő és grafikus",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 3,
+    "question": "Melyik NEM Duna-parti város az alábbiak közül?",
+    "options": [
+      "Komárom",
+      "Izsák",
+      "Mohács",
+      "Süttő"
+    ],
+    "answer": 1,
+    "expl": "Izsák város Bács-Kiskun megyében, a Kiskőrösi járásban, a Duna–Tisza közi homokhátságon található",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 4,
+    "question": "Milyen hangszeren játszik a koncertmester?",
+    "options": [
+      "nagybőgőn",
+      "brácsán",
+      "hegedűn",
+      "fuvolán"
+    ],
+    "answer": 2,
+    "expl": "A koncertmester a zenekar első hegedűse. A zenekar hierarchiájában a karmester és a művészeti vezető alatt áll. Az ő feladata a hangolás irányítása, ő a vonós szekció vezetője, aki felelős a vonósok teljesítményéért.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 5,
+    "question": "Melyik sportág olimpiai bajnokai Weisz Richárd, Keresztes Lajos, Kocsis Ferenc, Repka Attila?",
+    "options": [
+      "cselgáncs",
+      "birkózás",
+      "öttusa",
+      "vívás"
+    ],
+    "answer": 1,
+    "expl": "A birkózás olimpiai bajnokai",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 6,
+    "question": "Melyik országot nevezik a „juhok országának”?",
+    "options": [
+      "Görögországot",
+      "Skóciát",
+      "Új-Zélandot",
+      "Indiát"
+    ],
+    "answer": 2,
+    "expl": "Új-Zélandot nevezik leggyakrabban a „juhok országának”, mivel hagyományosan itt volt az egyik legmagasabb a juhok száma az emberi lakossághoz képest, jelenleg kb. 4,5 juh jut egy lakosra",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 7,
+    "question": "Ki volt az Magyarország uralkodója, amikor Jókai Mór megszületett?",
+    "options": [
+      "I. Ferenc József",
+      "V. (Jóságos) Ferdinánd",
+      "I. Ferenc",
+      "Mária Terézia"
+    ],
+    "answer": 2,
+    "expl": "Jókai Mór születésekor, 1825. február 18-án, I. Ferenc volt Magyarország uralkodója.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 8,
+    "question": "Milyen állat a karibu?",
+    "options": [
+      "hal",
+      "rénszarvas",
+      "madár",
+      "hüllő"
+    ],
+    "answer": 1,
+    "expl": "A karibu nem más, mint a rénszarvas (Rangifer tarandus) Észak-Amerikában őshonos, vadon élő alfaja",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 9,
+    "question": "Melyik ország elnöke volt Hoszni Mubárak 1981–2011 között?",
+    "options": [
+      "Egyiptom",
+      "Szíria",
+      "Líbia",
+      "Marokkó"
+    ],
+    "answer": 0,
+    "expl": "Egyiptom 4. elnöke volt Hoszni Mubárak (1928–2020)",
+    "type": "daily"
+  }, {
+    "date": "2026-12-15",
+    "id": 10,
+    "question": "Kirobban a francia–porosz háború, amelynek során III. Napóleon francia császár fogságba esik; az olasz csapatok bevonulnak Rómába, ezzel a pápai állam területe az Olasz Királyság része lesz; Budapesten átadják a forgalomnak a budavári siklót (akkori nevén Budai Hegypályát); megjelent Jókai Mór *Fekete gyémántok* című regénye; elhunyt Charles Dickens angol regényíró, id. Alexandre Dumas francia író. Mikor?",
+    "options": [
+      "1829",
+      "1852",
+      "1870",
+      "1889"
+    ],
+    "answer": 2,
+    "expl": "1870-ben történtek ezek az események.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 1,
+    "question": "🎄 Melyik országból indult el az a szokás, hogy adventi kalendáriummal számolják a napokat karácsonyig?",
+    "options": [
+      "Németországból",
+      "Ausztriából",
+      "Svájcból",
+      "Dániából"
+    ],
+    "answer": 0,
+    "expl": "Az első nyomtatott adventi naptárak a XX. század elején jelentek meg Németországban, miután egy édesanya kis süteményeket tűzött egy kartonra, hogy a kisfia lássa, hány nap van még hátra szentestéig.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 2,
+    "question": "Melyik fajtatiszta és fajtajellegű kutya az éllovas Magyarországon?",
+    "options": [
+      "német juhászkutya",
+      "tacskó ",
+      "puli",
+      "labrador"
+    ],
+    "answer": 1,
+    "expl": "Magyarországon a fajtatiszta és fajtajellegű kutyák mezőnyében a tacskó tartozik a legnépszerűbb kutyák közé, míg a hazai állomány nagy részét a keverék kutyák teszik ki",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 3,
+    "question": "Hány billentyű van egy szabványos zongorán?",
+    "options": [
+      "62",
+      "88",
+      "54",
+      "96"
+    ],
+    "answer": 1,
+    "expl": "Egy szabványos, modern zongorának 88 billentyűje van: 52 fehér és 36 fekete billentyű",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 4,
+    "question": "A felsorolt állatok közül melyik hal?",
+    "options": [
+      "tengeri tehén",
+      "tengeri kígyó",
+      "tengeri oroszlán",
+      "tengeri ló"
+    ],
+    "answer": 3,
+    "expl": "A tengeri ló kifejezés leggyakrabban a Csikóhalak (Hippocampus) nemzetség apró, különleges tengeri halaira utal",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 5,
+    "question": "Melyik növény Skócia nemzeti szimbóluma?",
+    "options": [
+      "bogáncs",
+      "borostyán",
+      "rózsa",
+      "hársfa"
+    ],
+    "answer": 0,
+    "expl": "Skócia nemzeti szimbóluma a bogáncs (angolul thistle).",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 6,
+    "question": "Az agincourt-i csata melyik háborúban hozott jelentős győzelmet Angliának?",
+    "options": [
+      "Harmincéves háború",
+      "I. világháború",
+      "Rózsák háborúja",
+      "Százéves háború"
+    ],
+    "answer": 3,
+    "expl": "Az agincourt-i csata a százéves háború egyik legjelentősebb angol győzelme volt. A csatára 1415. október 25-én került sor Észak-Franciaországban, ahol V. Henrik angol király létszámhátrányban lévő serege – elsősorban a híres angol hosszúíjaknak (longbow) és a sáros terepviszonyoknak köszönhetően – döntő győzelmet aratott a francia lovagi sereg felett.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 7,
+    "question": "Melyik országban található a Diavik gyémántbánya?",
+    "options": [
+      "Angola",
+      "Kanada",
+      "Oroszország",
+      "Botswana"
+    ],
+    "answer": 1,
+    "expl": "A Diavik gyémántbánya Kanadában található.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 8,
+    "question": "Hol volt a Hanza szövetség központja?",
+    "options": [
+      "Hamburg",
+      "Bréma",
+      "Lübeck",
+      "Berlin"
+    ],
+    "answer": 2,
+    "expl": "A Hanza-szövetség kereskedővárosok szövetsége volt, amely Észak-Európában és a Balti-térségben működött a XIII-XVII. században. A Hanza-szövetség központja Lübeck volt (Észak-Németországban), amelyet 1159-ben alapítottak.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 9,
+    "question": "Mi a girigári?",
+    "options": [
+      "polcos állvány",
+      "kártyakombináció",
+      "rőpképtelen madár",
+      "székely étel"
+    ],
+    "answer": 1,
+    "expl": "Leginkább a ferbliben használatos kifejezés: négy különböző színű, közvetlenül egymás után következő értékű kártyalap egy játékos kezében.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-16",
+    "id": 10,
+    "question": "Meghal I. Károly román király és X. Pius pápa; Szarajevóban Gavrilo Princip meggyilkolja Ferenc Ferdinánd főherceget, a Monarchia trónörökösét és feleségét; a merénylet láncreakciót indít el, és augusztusban kitör az első világháború; ünnepélyesen megnyitják a Panama-csatornát az Atlanti- és a Csendes-óceán között. Mikor?",
+    "options": ["1914", "1884", "1928", "1936"],
+    "answer": 0,
+    "expl": "Ezek az események 1914-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 1,
+    "question": "🎄 Ki állította fel az első élő állatos karácsonyi betlehemet?",
+    "options": [
+      "Szent András",
+      "Szent István",
+      "Szent János",
+      "Szent Ferenc"
+    ],
+    "answer": 3,
+    "expl": "Az első élő állatos karácsonyi betlehemet Assisi Szent Ferenc állította fel. A hagyomány szerint a ferences rend alapítója 1223 karácsonyán, az itáliai Greccio falu melletti egyik barlangban rendezte be a jelenetet. Ferenc célja az volt, hogy a hívők kézzelfoghatóan és életszerűen tapasztalhassák meg Jézus születésének körülményeit",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 2,
+    "question": "Melyik országot támadta meg Németország a Barbarossa-hadművelet keretében?",
+    "options": [
+      "Nagy-Britanniát",
+      "Szovjetuniót",
+      "Lengyelországot",
+      "az USA-t"
+    ],
+    "answer": 1,
+    "expl": "A Barbarossa hadművelet a második világháború során a Németország támadása volt a Szovjetunió ellen. A hadművelet 1941. június 22-én indult, és célja a Szovjetunió európai részének gyors elfoglalása volt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 3,
+    "question": "Melyik Európa legnagyobb szigete?",
+    "options": [
+      "Izland",
+      "Szicília",
+      "Brit-sziget",
+      "Ciprus"
+    ],
+    "answer": 2,
+    "expl": "Európa legnagyobb szigete a Brit-sziget (229 957 km²). Izland (103 000 km²), Szicília (25 400 km²), Ciprus (9 251 km²)",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 4,
+    "question": "Melyik évben kezdte meg rendszeres adását a Magyar Televízió állandó, hivatalos műsora?",
+    "options": [
+      "1953",
+      "1956",
+      "1957",
+      "1961"
+    ],
+    "answer": 2,
+    "expl": "Bár a kísérleti adások már korábban elindultak, 1957. december 1-jén kezdte meg rendszeres adását a Magyar Televízió",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 5,
+    "question": "Melyik európai város neve jelent magyarul fehér várost?",
+    "options": [
+      "Lisszabon",
+      "Amszterdam",
+      "Helsinki",
+      "Belgrád"
+    ],
+    "answer": 3,
+    "expl": "A „fehér város” Belgrád nevének jelentése.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 6,
+    "question": "Melyik elemet fedezte fel Hevesy György kémikus 1923-ban a koppenhágai laboratóriumban?",
+    "options": [
+      "polóniumot",
+      "kriptont",
+      "hafniumot",
+      "telúrt"
+    ],
+    "answer": 2,
+    "expl": "Hevesy György 1923-ban a koppenhágai laboratóriumban fedezte fel a hafniumot, amelyet a felfedezés helye, Koppenhága latin neve után nevezett el. Ez a felfedezés jelentős hatással volt az izotópok fogalmának tisztázására és a kémiai kutatásokban.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 7,
+    "question": "A honfoglaló magyarok hitvilágában ki volt a „világfa” vagy „életfa” tetején lakó, mindent látó mitologikus madár?",
+    "options": [
+      "gólya",
+      "turul",
+      "főnix",
+      "aranyszárnyú sas"
+    ],
+    "answer": 1,
+    "expl": "A honfoglaló magyarok hitvilágában a „világfa” vagy „életfa” tetején lakó, mindent látó mitologikus madár a turul.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 8,
+    "question": "Az egyiptomi mitológiában ki az alvilág istene, akit gyakran sakálfejjel ábrázolnak?",
+    "options": [
+      "Thot",
+      "Hórusz",
+      "Anubisz",
+      "Ozirisz"
+    ],
+    "answer": 2,
+    "expl": "Az az egyiptomi mitológiában a sakálfejjel ábrázolt alvilág istene Anubisz.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 9,
+    "question": "Melyik nyelv használja a hangul nevű ábécét?",
+    "options": [
+      "hindi",
+      "vietnámi",
+      "thai",
+      "koreai"
+    ],
+    "answer": 3,
+    "expl": "A hangul a koreai nyelv ábécéje, melynek létrejöttét Nagy Szedzsong királynak tulajdonítják, aki az 1440-es években fejlesztette ki",
+    "type": "daily"
+  }, {
+    "date": "2026-12-17",
+    "id": 10,
+    "question": "A helsinki olimpián a magyar csapat eléri történetének legnagyobb sikerét (16 aranyérem); Rákosi Mátyás a Minisztertanács elnökévé válva a diktatúra nyílt csúcsára ér; Londonban elhunyt VI. György király, és trónra lép lánya, II. Erzsébet; az USA felrobbantja a világ első hidrogénbombáját; Ernest Hemingway megjelenteti *Az öreg halász és a tenger* című kisregényét. Mikor?",
+    "options": [
+      "1960",
+      "1946",
+      "1952",
+      "1957"
+    ],
+    "answer": 2,
+    "expl": "1952-ben történtek ezek az események.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 1,
+    "question": "🎄 Melyik karácsonyi regény feldolgozása az *Isten pénze* című musical?",
+    "options": [
+      "Truman Capote: Karácsonyi emlék",
+      "Charles Dickens: Karácsonyi ének",
+      "Hans Christian Andersen: Téli mesék",
+      "E. T. A. Hoffmann: Diótörő és Egérkirály"
+    ],
+    "answer": 1,
+    "expl": "*Isten pénze* című musical Charles Dickens: Karácsonyi ének című klasszikus kisregényébõl írt magyar zenés mű, a legtöbbet játszott musicalek egyike.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 2,
+    "question": "Hány utazást tett Jonathan Swift hőse, Gulliver?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "expl": "Gulliver összesen 4 utazást tett Jonathan Swift (1667–1745) híres, *Gulliver utazásai* (1726) című szatirikus regényében. Mivel a popkultúrában és a gyerekeknek szóló feldolgozásokban szinte mindig csak az első két helyszín jelenik meg, sokan nem tudják, hogy a teljes műben négy önálló utazás szerepel",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 3,
+    "question": "Milyen nemzetiségű volt Abel Tasman utazó,  felfedező?",
+    "options": [
+      "holland",
+      "portugál",
+      "spanyol",
+      "svéd"
+    ],
+    "answer": 0,
+    "expl": "Abel Janszoon Tasman (1603–1659) holland felfedező, hajós és kereskedő, Tasmania névadója. Nagy érdeme, hogy több mint egy évszázaddal megelőzte James Cook kapitányt, aki a térség második nagy európai feltérképezője volt. Elsősorban a Holland Kelet-indiai Társaság megbízásából 1642 és 1644 közt tett utazásairól vált ismertté",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 4,
+    "question": "Melyik vallást alapította Nának guru a XV. században?",
+    "options": [
+      "a brahmanizmust",
+      "a dzsainizmust",
+      "a szikhizmust",
+      "a hinduizmust"
+    ],
+    "answer": 2,
+    "expl": "Nának guru a szikh vallás alapítója, a tíz szikh guru közül az első.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 5,
+    "question": "Melyik folyó partján fekszik Firenze?",
+    "options": [
+      "Po",
+      "Arno",
+      "Tiberis (Tevere)",
+      "Piave"
+    ],
+    "answer": 1,
+    "expl": "Firenze, Toszkána régió székhelye és kulturális központja, az Arno folyó partján fekszik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 6,
+    "question": "Mi a címe Deák Kristóf 2017-ben Oscar-díjat nyert rövidfilmjének?",
+    "options": [
+      "Mindenki",
+      "Testről és lélekről",
+      "Saul fia",
+      "Akik maradtak"
+    ],
+    "answer": 0,
+    "expl": "A Mindenki (Sing) nyerte el a legjobb élőszereplős rövidfilm Oscar-díját. Ez volt az első magyar Oscar-díj ebben a kategóriában.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 7,
+    "question": "Melyik állatról írta G. K. Chesterton egy versében?",
+    "quote": "minden négylábú állatokra<br>egy ördögi paródia.",
+    "options": [
+      "a teve",
+      "a szamár",
+      "a zsiráf",
+      "a disznó"
+    ],
+    "answer": 1,
+    "expl": "*A szamár* című versében írta e sorokat G. K. Chesterton (Kosztolányi Dezső fordította)",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 8,
+    "question": "Mi a gyaur szó jelentése?",
+    "options": [
+      "hitetlen",
+      "harcos",
+      "kereskedő",
+      "zarándok"
+    ],
+    "answer": 0,
+    "expl": "A gyaur szó az iszlám világban a nem muszlimokra használt megnevezés volt. Jelentése: hitetlen vagy vallástalan.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 9,
+    "question": "Melyik nemzet ikonikus alkoholos itala a szőlőtörkölyből készült grappa?",
+    "options": [
+      "finn",
+      "olasz",
+      "spanyol",
+      "görög"
+    ],
+    "answer": 1,
+    "expl": "A grappa olasz törkölypárlat, az észak-olaszországi kisvárosból, Bassano del Grappából indult világ körüli útra, és a nevét is innen eredeztetik. A grappa európai uniós eredetvédelem alatt áll és Olaszországban készülhet",
+    "type": "daily"
+  }, {
+    "date": "2026-12-18",
+    "id": 10,
+    "question": "A pozsonyi országgyűlésen a magyar rendek „életüket és vérüket” (vitam et sanguinem) ajánlják fel Mária Terézia trónjának védelmére; Oroszországban palotaforradalom útján I. Péter lánya, Erzsébet lép a trónra; Vitus Bering észak-amerikai expedíciója során kiköt Alaszka partjainál; Bécsben elhunyt Antonio Vivaldi olasz barokk zeneszerző. Mikor?",
+    "options": [
+      "1694",
+      "1708",
+      "1723",
+      "1741"
+    ],
+    "answer": 3,
+    "expl": "Ezek az események 1741-ben történtek.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 1,
+    "question": "🎄 Ki komponálta a *Csendes éj* című karácsonyi dalt?",
+    "options": [
+      "Georg Friedrich Händel",
+      "Franz Schubert",
+      "Arnold Schönberg",
+      "Franz Gruber"
+    ],
+    "answer": 3,
+    "expl": "A *Csendes éj* (Stille Nacht) Joseph Mohr osztrák tiszteletes írta versként 1816-ban, amit két évvel később, 1818 szentestéjén Franz Xaver Gruber templomi kórusvezető és orgonista zenésített meg. A művet még aznap este előadták Salzuburg mellett, az oberndorfi Szent Miklós-templom szentmiséjén.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 2,
+    "question": "Mikor adták elő első alkalommal Kölcsey Himnuszát Erkel megzenésítésében?",
+    "options": [
+      "1805",
+      "1823",
+      "1844",
+      "1889"
+    ],
+    "answer": 2,
+    "expl": "Kölcsey versének megzenésítésére kiírt pályázaton Erkel Ferenc első díjat nyert és a nyertes pályaművet először a pesti Nemzeti Színházban mutatta be 1844. július 2-án.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 3,
+    "question": "Melyik legendás aranyváros után kutattak a spanyol felfedezők Dél-Amerikában?",
+    "options": [
+      "Atlantisz",
+      "Xanadu",
+      "Árkádia",
+      "Eldorádó"
+    ],
+    "answer": 3,
+    "expl": "A legendás aranyváros Dél-Amerikában, amelyet a spanyol felfedezők kutattak, Eldorádó (El Dorado).",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 4,
+    "question": "A spanyolországi „La Tomatina” fesztiválon a résztvevők mivel dobálják egymást?",
+    "options": [
+      "szőlővel",
+      "sült tökkel",
+      "paradicsommal",
+      "tojással"
+    ],
+    "answer": 2,
+    "expl": "A spanyolországi „La Tomatina” fesztiválon a résztvevők paradicsommal dobálják egymást, ahol több mint 150 tonnányi paradicsomot hajigálják egymásra",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 5,
+    "question": "Melyik bolygó a legnagyobb a Naprendszerben?",
+    "options": [
+      "Uránusz",
+      "Szaturnusz",
+      "Mars",
+      "Jupiter"
+    ],
+    "answer": 3,
+    "expl": "A Naprendszer legnagyobb bolygója a Jupiter, mérete és tömege nagyobb, mint a Naprendszer összes többi bolygójának együttes tömege",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 6,
+    "question": "Melyik Mozart-operában szerepel Az Éj királynője, Pamina, Sarastro és Tamino herceg?",
+    "options": [
+      "Szöktetés a szerájból",
+      "Figaro házassága",
+      "Don Giovanni",
+      "A varázsfuvola"
+    ],
+    "answer": 3,
+    "expl": "A felsoroltak A varázsfuvola (Die Zauberflöte) kétfelvonásos, német nyelvű opera szereplői. A Varázsfuvola Mozart egyik leggyakrabban előadott műve, egyúttal az egyik legösszetettebb is – utalásrendszere a legalapvetőbb szimbólumokat vonultatja fel. Mozart utolsó operája.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 7,
+    "question": "Kik ünneplik a névnapjukat karácsony előtt, december 24-én?",
+    "options": [
+      "Tamás és Tamara",
+      "Ádám és Éva",
+      "István és Stefánia",
+      "Viktória és Dagobert"
+    ],
+    "answer": 1,
+    "expl": "December 24-én, szenteste napján Ádám és Éva ünnepli a névnapját. Ez a két legfőbb és hivatalos névnap ezen a napon, amely a bibliai teremtéstörténetre, az első emberpárra utal.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 8,
+    "question": "Melyik amerikai emlékműre van vésve a következő felirat: „Adjátok nekem a fáradtakat, a szegényeket. Az összezsúfolódott tömegeket, akik vágynak arra, hogy szabadon lélegezhessenek.”",
+    "options": [
+      "Lincoln-emlékmű",
+      "Washington-emlékmű",
+      "Rushmore-hegy",
+      "Szabadság-szobor"
+    ],
+    "answer": 3,
+    "expl": "A Szabadság-szobor talapzatán lévő emléktáblán olvasható a felirat. Franciaország 1884-ben ajándékozta az Egyesült Államoknak a Szabadság-szobrot, az emlékművet 1886. október 28-án, az amerikai függetlenségi nyilatkozat századik évfordulóján avatták fel New Yorkban.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 9,
+    "question": "Mi a görög „apostol” szó jelentése?",
+    "options": [
+      "tudós",
+      "dicsfény,",
+      "küldött",
+      "szónok"
+    ],
+    "answer": 2,
+    "expl": "Az apostol szó eredete a görög küldött szó.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-19",
+    "id": 10,
+    "question": "Kirobban az őszödi beszéd kiszivárgása miatti súlyos politikai válság, erőszakos kormányellenes tüntetésekkel Budapesten; Montenegró kikiáltja függetlenségét és békésen különválik Szerbiától; Bagdadban kivégzik Szaddám Huszein megbuktatott iraki diktátort; a magyar labdarúgó-válogatott Eb-selejtezőn 2:1-es vereséget szenved Máltától. Mikor?",
+    "options": [
+      "2003",
+      "2000",
+      "2009",
+      "2006"
+    ],
+    "answer": 3,
+    "expl": "2006-ban történtek ezek az események.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 1,
+    "question": "🎄 Ki írta a *Karácsonyi ének* című kisregényt?",
+    "options": [
+      "Mark Twain",
+      "Charles Dickens",
+      "Oscar Wilde",
+      "Jane Austen"
+    ],
+    "answer": 1,
+    "expl": "Charles Dickens Az 1843-ban megjelent történet annyira népszerűvé vált, hogy nagyban hozzájárult a karácsony modern, családközpontú és jótékonykodó ünnepi arcának kialakulásához.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 2,
+    "question": "Milyen udvar a Budai Vár egyik látványossága?",
+    "options": [
+      "Lovas",
+      "Oroszlános",
+      "Mátyás",
+      "Török"
+    ],
+    "answer": 1,
+    "expl": "A Budai Vár egyik legnagyobb látványossága az Oroszlános Udvar",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 3,
+    "question": "Mi a neve Európa legnagyobb még aktív vulkánjának?",
+    "options": [
+      "Krakatau",
+      "Stromboli",
+      "Etna",
+      "Vezúv"
+    ],
+    "answer": 2,
+    "expl": "Az Etna a Föld egyik legaktívabb vulkánja, egyben Szicília legmagasabb pontja.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 4,
+    "question": "Hol őshonos a röpképtelen kakapó (vagy bagolypapagáj)?",
+    "options": [
+      "Új-Zéland",
+      "Dél-Amerika",
+      "Ausztrália",
+      "Afrika"
+    ],
+    "answer": 0,
+    "expl": "A kakapó éjszaka aktív, földön fészkelő, súlyosan veszélyeztetett madárfaj, amely Új-Zélandon őshonos",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 5,
+    "question": "Ki mondta: „Színház az egész világ, és színész benne minden férfi és nő.”?",
+    "options": [
+      "Karinthy Frigyes",
+      "Vittorio De Sica",
+      "William Shakespeare",
+      "Sir Laurence Olivier"
+    ],
+    "answer": 2,
+    "expl": "A szállóige Shakespeare-től származik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 6,
+    "question": "Mi az alcázar?",
+    "options": [
+      "templom",
+      "börtön",
+      "fellegvár",
+      "démon"
+    ],
+    "answer": 2,
+    "expl": "Az alcázar fellegvár.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 7,
+    "question": "Ki rendezte a *Te rongyos élet*, a *Titánia, Titánia* és a *Kitörés* című filmeket?",
+    "options": [
+      "Fehér György",
+      "Bacsó Péter",
+      "Gárdos Péter",
+      "Maár Gyula"
+    ],
+    "answer": 1,
+    "expl": "A *Te rongyos élet*, a *Titánia, Titánia* és a *Kitörés* című filmek rendezője Bacsó Péter.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 8,
+    "question": "Melyiknek a legkisebb a pH-értéke?",
+    "options": [
+      "esővíz",
+      "citromlé",
+      "tej",
+      "szappanos víz"
+    ],
+    "answer": 1,
+    "expl": "A citromlé pH-értéke általában 2.0 és 2.5 között mozog, ami rendkívül savasnak számít. A pH-érték egy skála, amely a savasság vagy lúgosságat (bázikusság) méri, ahol a 7-es érték a semlegesnek számít.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 9,
+    "question": "Kinek a szobra a *Búsuló juhász*?",
+    "options": [
+      "Fadrusz János",
+      "Kisfaludi Strobl Zsigmond",
+      "Izsó Miklós",
+      "Ferenczy Béni"
+    ],
+    "answer": 2,
+    "expl": "A *Búsuló juhász* Izsó Miklós szobra.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-20",
+    "id": 10,
+    "question": "A világ számítástechnikai rendszerei nagyobb összeomlás nélkül vészelik át az ezredfordulós &#39;Y2K&#39; átállást; Magyarország az államalapítás ezeréves évfordulóját ünnepli, a Szent Koronát a Parlamentbe szállítják; Sydney-ben megrendezik a XXVII. nyári olimpiai játékokat, ahol Csollány Szilveszter aranyérmet szerez; Vlagyimir Putyint először választják meg Oroszország elnökévé. Mikor?",
+    "options": [
+      "1996",
+      "2000",
+      "2004",
+      "2008"
+    ],
+    "answer": 1,
+    "expl": "A fenti történelmi események 2000-ben történtek.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 1,
+    "question": "🎄 Melyik városban játszódik a *Reszkessetek, betörők!* első részének nagy része, ahol Kevin egyedül marad karácsonykor a családi házban?",
+    "options": [
+      "Chicago",
+      "New York",
+      "Los Angeles",
+      "Miami"
+    ],
+    "answer": 0,
+    "expl": "Bár a második részben Kevin New Yorkba keveredik, az ikonikus családi ház Chicagóban (pontosabban a közeli Winnetka külvárosban) található, és a mai napig turisták ezrei látogatják.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 2,
+    "question": "🎄 Melyik magas, kupola alakú, diófélékből és kandírozott gyümölcsökből készült desszertet fogyasztják Olaszországban karácsonykor?",
+    "options": [
+      "cannoli",
+      "panna cotta",
+      "sfogliatelle",
+      "panettone"
+    ],
+    "answer": 3,
+    "expl": "Az olasz karácsony hagyományos étele panettone: könnyű, édes kalács, amely mazsolával és kandírozott gyümölcsökkel/gyümölcshéjakkal van töltve.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 3,
+    "question": "Milyen tojásból keletkezett a világ a finn mitológia szerint?",
+    "options": [
+      "kacsatojásból",
+      "hattyútojásból",
+      "sastojásból",
+      "lúdtojásból"
+    ],
+    "answer": 0,
+    "expl": "A *Kalevala* teremtésmondája szerint egy kacsa tojásaiból alakult ki a világ. A tojás darabjaiból lett többek között az ég és a föld.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 4,
+    "question": "Melyik költőnk lapja volt a Diétai Magyar Múzsa?",
+    "options": [
+      "Csokonai Vitéz Mihály",
+      "Berzsenyi Dániel",
+      "Kölcsey Ferenc",
+      "Kazinczy Ferenc"
+    ],
+    "answer": 0,
+    "expl": "A Diétai Magyar Múzsa az 1796-os pozsonyi országgyűlés idején jelent meg. Csokonai tréfás és politikai verseket közölt benne.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 5,
+    "question": "Hogy hívják Ázsiában a nyári, heves esőzéseket okozó szelet?",
+    "options": [
+      "monszun",
+      "tájfun",
+      "szirrokkó",
+      "passzát"
+    ],
+    "answer": 0,
+    "expl": "A monszun egy évszakosan változó szélrendszer, amely nyáron a tenger felől hoz rendkívül csapadékos levegőt, létfontosságú vizet biztosítva a mezőgazdaságnak.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 6,
+    "question": "Melyik női zenekar frontembere volt Beyoncé Knowles, mielőtt szólókarrierbe kezdett?",
+    "options": [
+      "Destiny's Child",
+      "TLC",
+      "Spice Girls",
+      "The Pussycat Dolls"
+    ],
+    "answer": 0,
+    "expl": "A Destiny&#39;s Child minden idők egyik legsikeresebb lánybandája volt, amelynek feloszlása után Beyoncé 2003-ban a *Dangerously in Love* című albummal robbant be szóló előadóként.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 7,
+    "question": "A Bibliában melyik királynak kellett eldöntenie, hogy a két nő közül melyik az anyja egy gyermeknek?",
+    "options": [
+      "Dávid",
+      "Saul",
+      "Salamon",
+      "Heródes"
+    ],
+    "answer": 2,
+    "expl": "Salamon király a gyermek kettévágását javasolta, hogy kiderítse, ki az igazi anya: a valódi szülő ugyanis azonnal lemondott a gyermekről, csak hogy megmentse az életét. Ebből a történetből ered a „salamoni döntés” kifejezésünk.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 8,
+    "question": "Melyik volt az első játékfilm, amelyet teljes egészében számítógéppel (CGI) animáltak?",
+    "options": [
+      "Toy Story - Játékháború",
+      "Shrek",
+      "Jégkorszak",
+      "Egy bogár élete"
+    ],
+    "answer": 0,
+    "expl": "A Pixar stúdió 1995-ben bemutatott Toy Story című alkotása forradalmasította a filmipart, és ez volt az első alkalom, hogy egy animációs filmet Oscar-díjra jelöltek a legjobb eredeti forgatókönyv kategóriájában.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 9,
+    "question": "Melyik téli sportágban mérik össze a tudásukat a versenyzők sífutásban és lövészetben?",
+    "options": [
+      "biatlon",
+      "bob",
+      "curling",
+      "szkeleton"
+    ],
+    "answer": 0,
+    "expl": "A biatlon (vagy északi összetett) rendkívüli állóképességet és koncentrációt igényel, hiszen a versenyzőknek hatalmas fizikai megterhelés után, magas pulzussal kell hajszálpontosan lőniük.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-21",
+    "id": 10,
+    "question": "Bocskai Istvánt a szerencsi országgyűlésen Magyarország és Erdély fejedelmévé választják; Angliában Guy Fawkes és társai megkísérlik felrobbantani a parlamentet a lőporos összeesküvésben; Spanyolországban megjelenik Miguel de Cervantes *Don Quijote* című regényének első része; a szultán díszes koronát küld Bocskainak, aki azt a Rákos mezején csak ajándékként fogadja el. Mikor?",
+    "options": [
+      "1605",
+      "1649",
+      "1687",
+      "1701"
+    ],
+    "answer": 0,
+    "expl": "Ezek az események 1605-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 1,
+    "question": "🎄 Ki komponálta a *White Christmas* című dalt?",
+    "options": [
+      "Cole Porter",
+      "Irving Berlin",
+      "George Gershwin",
+      "Robert Stolz"
+    ],
+    "answer": 1,
+    "expl": "A *White Christmas* Irving Berlin dala, melyet Bing Crosby énekelt fel eredetileg az *Egész évben farsang* című filmhez. Crosby verziója minden idők legnagyobb példányszámban elkelt kislemeze 50 millió elkelt hanghordozóval",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 2,
+    "question": "Melyik ország területén található Belső-Ázsia és a régi kelet egyik legfontosabb városa, Szamarkand?",
+    "options": [
+      "Kazahsztán",
+      "Üzbegisztán",
+      "Kirgizisztán",
+      "Tadzsikisztán"
+    ],
+    "answer": 1,
+    "expl": "A világ egyik legrégebbi város, Szamarkand,  Üzbegisztánban található.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 3,
+    "question": "Mit jelent az evidens szó?",
+    "options": [
+      "megbocsátó, megkegyelmező",
+      "alkalmatlan, nem gyakorlatias",
+      "illemtudó, jólnevelt",
+      "nyilvánvaló, magától értetődő"
+    ],
+    "answer": 3,
+    "expl": "Az evidens szó jelentése: nyilvánvaló, magától értetődő, egyértelmű, kézenfekvő",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 4,
+    "question": "A rebarbara melyik része mérgező?",
+    "options": [
+      "a szárak",
+      "a levelek",
+      "a virágok",
+      "a gyökerei"
+    ],
+    "answer": 1,
+    "expl": "A rebarbara (Rheum rhabarbarum) levelei mérgezőek, ezért fogyasztásra alkalmatlanok, de a levélnyeleket fogyaszthatjuk.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 5,
+    "question": "Mi történt 1837. augusztus 22-én?",
+    "options": [
+      "Lyonban leverték a béremelést követelő selyemszövő munkások felkelését",
+      "Szent Ilona szigetén meghalt Napóleon",
+      "Megnyílt az első pesti magyar színház",
+      "Megalakult a Nemzetközi Vöröskereszt"
+    ],
+    "answer": 2,
+    "expl": "A megadott napon nyílt meg a Pesti Magyar Színház.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 6,
+    "question": "Melyik országban található II. Ramszesz fáraó és Hator istennő sziklatemploma?",
+    "options": [
+      "Jordániában",
+      "Egyiptomban",
+      "Marokkóban",
+      "Szíriában"
+    ],
+    "answer": 1,
+    "expl": "Egyiptomban, Abu Szimbelben található II. Ramszesz fáraó és Hator istennő sziklatemploma",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 7,
+    "question": "Minek a felfedezését köszönhetjük Karl Landsteinernek?",
+    "options": [
+      "a tuberkulózis kórokozóját",
+      "hepatitis C-vírus felfedezését",
+      "AB0-vércsoportokat",
+      "a diftéria elleni terápia kidolgozását"
+    ],
+    "answer": 2,
+    "expl": "Karl Landsteiner 1930-ban orvosi Nobel-díjat kapott az AB0-vércsoport felfedezéséért.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 8,
+    "question": "Ki komponálta a *Holdfényszonáta* című zeneművet?",
+    "options": [
+      "Beethoven",
+      "Mozart",
+      "Chopin",
+      "Bach"
+    ],
+    "answer": 0,
+    "expl": "A *Holdfényszonáta* című zeneművet Ludwig van Beethoven komponálta 1801-ben. A darab eredeti címe cisz-moll szonáta, a „Holdfény” nevet egy zenekritikus adta neki a zeneszerző halála után, mert a dallam a svájci Luzerni-tó holdvilágos éjszakájára emlékeztette.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 9,
+    "question": "Hol őshonos az egérmaki, a világ egyik legkisebb emlőse?",
+    "options": [
+      "Madagaszkáron",
+      "Új-Guineában",
+      "Borneón",
+      "Srí Lankán"
+    ],
+    "answer": 0,
+    "expl": "Az egérmakik kizárólag Madagaszkáron élnek. Néhány fajuk mindössze néhány tíz grammos, a világ legkisebb főemlősei közé tartoznak.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-22",
+    "id": 10,
+    "question": "Ferenc József szentesíti a Wekerle Sándor-féle egyházpolitikai törvényeket, bevezetve a kötelező polgári házasságot és az állami anyakönyvvezetést; a Lumière fivérek Párizsban megtartják a világ legelső nyilvános mozielőadását; Wilhelm Röntgen felfedezi az X-sugarakat (a röntgensugárzást); Alfred Nobel aláírja végrendeletét, megalapítva a Nobel-díjat. Mikor?",
+    "options": [
+      "1849",
+      "1895",
+      "1806",
+      "1917"
+    ],
+    "answer": 1,
+    "expl": "Ezek az események 1895-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 1,
+    "question": "🎄 Mit jelent, ha karácsonykor pókhálót találsz a faágakon egy ukrán népi legenda szerint?",
+    "options": [
+      "rossz ómen",
+      "közelgő esküvő",
+      "szerencse és jólét",
+      "hosszú tél"
+    ],
+    "answer": 2,
+    "expl": "A pókok hálója a szerencsét és a jólétet jelképezik, ez vezetett ahhoz, hogy a karácsonyfát kezdték díszíteni ezüstös, pókhálót imitáló girlandokkal. A girlandok így a pók hálójának szimbólumává váltak, emlékeztetve a családokat a csodára és a reményre.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 2,
+    "question": "Melyik amerikai államból származik a cajun zene?",
+    "options": [
+      "Louisiana",
+      "Texas",
+      "Tennessee",
+      "Kentucky"
+    ],
+    "answer": 0,
+    "expl": "A cajun zenét a Kanadából Louisianába menekült francia ajkú telepesek (az akádiaiak) hozták létre, és a mai napig jellegzetes hangszere a harmonika és a hegedű.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 3,
+    "question": "Melyik országban indult a Szolidaritás mozgalom?",
+    "options": [
+      "Lengyelországban",
+      "Magyarországon",
+      "Csehszlovákiában",
+      "Romániában"
+    ],
+    "answer": 0,
+    "expl": "A Lech Wałęsa vezette független szakszervezet a gdański hajógyárból indult el 1980-ban, és kulcsszerepet játszott a kommunista blokk összeomlásában és a hidegháború lezárásában.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 4,
+    "question": "Albert Schweitzer orvos-misszionárius, teológus, filozófus 1913-ban kórházat alapított Lambarénében. Melyik mai ország területén található ez az afrikai város?",
+    "options": [
+      "Kongó",
+      "Gabon",
+      "Mali",
+      "Szudán"
+    ],
+    "answer": 1,
+    "expl": "A Nobel-békedíjas Albert Schweitzer a Francia Egyenlítői Afrikában, a mai Gabonban alapította kórházát.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 5,
+    "question": "Miről híres a holland város, Delft?",
+    "options": [
+      "a sajtról",
+      "a kerámiáról",
+      "a gyémántcsiszolásról",
+      "a csipkeverésről"
+    ],
+    "answer": 0,
+    "expl": "A híres kék-fehér delfti porcelán (fajansz) a XVII. században vált világhírűvé, amikor a holland fazekasok elkezdték utánozni a rendkívül drága kínai porcelánt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 6,
+    "question": "Melyik művészeti ág képviselője Marcel Marceau?",
+    "options": [
+      "pantomim",
+      "opera",
+      "balett",
+      "szobrászat"
+    ],
+    "answer": 0,
+    "expl": "Marcel Marceau, a „csend mestere” alkotta meg Bip nevű fehér arcú, csíkos pólós karakterét, és a második világháború alatt zsidó származású gyermekek tucatjait mentette meg azzal, hogy hang nélkül kommunikált velük.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 7,
+    "question": "Angus király 757 körül alapította az egyik legmagasabb brit rendjelet. Melyiket?",
+    "options": [
+      "Bogáncs-rend",
+      "Térdszalagrend",
+      "Fürdőrend",
+      "Szent Mihály és Szent György-rend"
+    ],
+    "answer": 0,
+    "expl": "A legősibb skót lovagrend jelképe a bogáncs, amely a legenda szerint azért lett Skócia nemzeti virága, mert a belé lépő mezítlábas viking hódítók felkiáltása figyelmeztette a skótokat a lesben álló ellenségre.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 8,
+    "question": "Mi a naan az indiai konyhában?",
+    "options": [
+      "lepénykenyér",
+      "fűszeres rizses hús",
+      "lencsefőzelék",
+      "joghurtos ital"
+    ],
+    "answer": 0,
+    "expl": "A hagyományosan agyagkemencében (tandoorban) sütött naan kenyeret gyakran fokhagymás vajjal kenik meg, és evőeszköz helyett használják a szaftos indiai ételek mártogatásához.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 9,
+    "question": "Mi a hidrogén-klorid vizes oldatának köznapi neve?",
+    "options": [
+      "ciánsav",
+      "salétromsav",
+      "sósav",
+      "királyvíz"
+    ],
+    "answer": 2,
+    "expl": "Színtelen, szúrós szagú, maró hatású sósav neve.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-23",
+    "id": 10,
+    "question": "Csernoch János esztergomi érsek felszenteli a szegedi Fogadalmi Templom alapkövét; a New York-i Times Square-en először engedik le a szilveszteri fénygömböt; Molnár Ferenc könyv formájában is megjelenteti *A Pál utcai fiúk* című regényét; Paul Cornu francia mérnök helikopterével először emelkedik szabadon a magasba. Mikor?",
+    "options": [
+      "1858",
+      "1897",
+      "1923",
+      "1907"
+    ],
+    "answer": 3,
+    "expl": "Ezek az események 1907-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 1,
+    "question": "🎄 Ki festette az *Angyali üdvözlet* című képet?",
+    "image": "img/20261224.jpg",
+    "options": [
+      "Tiziano Vecellio",
+      "Leonardo da Vinci",
+      "Sandro Botticelli",
+      "Caravaggio"
+    ],
+    "answer": 1,
+    "expl": "Leonardo da Vinci, 1472 körül.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 2,
+    "question": "🎄 Melyik szenteste fogyasztott ételhez kapcsolódik a hiedelem, miszerint gazdagságot és sok pénzt hoz a házhoz?",
+    "options": [
+      "hal",
+      "töltött káposzta",
+      "borkrémleves",
+      "pulykasült"
+    ],
+    "answer": 0,
+    "expl": "A karácsonyi halvacsora (pl. halászlé, rántott ponty) mélyen gyökerezik a magyar kultúrában; a gyorsan úszó hal a család előrehaladását, a pikkelyei pedig a gazdagságot jelképezték az új évre.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 3,
+    "question": "🎄 Melyik animációs filmben utaznak a gyerekek egy varázslatos gőzmozdonnyal az Északi-sarkra, hogy találkozzanak a Mikulással?",
+    "options": [
+      "Polar Expressz",
+      "Karácsonyi lidércnyomás",
+      "Klaus - A karácsony titkos története",
+      "Grincs"
+    ],
+    "answer": 0,
+    "expl": "A 2004-ben bemutatott *Polar Expressz* volt az első olyan egész estés mozifilm, amelyet teljesen digitális mozgásrögzítéssel (performance capture) készítettek, és Tom Hanks egymaga hat karaktert alakított benne.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 4,
+    "question": "🎄 Ki a Mikulás leghíresebb, piros orrú rénszarvasa a közkedvelt karácsonyi dalban és mesében?",
+    "options": [
+      "Rudolf",
+      "Táltos",
+      "Íjas",
+      "Villám"
+    ],
+    "answer": 0,
+    "expl": "Rudolf történetét 1939-ben írták egy áruházi reklámfüzethez, és a világító piros orrú szarvas alakja azóta a popkultúra és az ünnepi dekorációk szerves részévé vált.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 5,
+    "question": "🎄 Melyik zöldellő növény ágait szokták a karácsonyi magyal mellett az ajtókra és ablakokra tenni koszorúként, mint az örök élet szimbólumát?",
+    "options": [
+      "fenyő",
+      "tölgy",
+      "nyírfa",
+      "fűzfa"
+    ],
+    "answer": 0,
+    "expl": "🎄 Az örökzöld fenyőkből font koszorúk már a rómaiak idején is a győzelmet és a reményt jelképezték, a keresztény hagyományban pedig a kör alak a végtelenséget és Isten szeretetét mutatja.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 6,
+    "question": "🎄 Mi a neve a szenteste felszolgált hagyományos lengyel karácsonyi vacsorának, amely szigorúan 12 fogásból áll?",
+    "options": [
+      "Wigilia",
+      "Cena",
+      "Fiesta",
+      "Banquete"
+    ],
+    "answer": 0,
+    "expl": "A lengyel Wigilia során a 12 fogás a 12 apostolt jelképezi, a vacsorát hús nélkül készítik (főleg halból és céklalevesből), és az asztalnál mindig hagynak egy üres helyet és terítéket a váratlan vendégeknek.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 7,
+    "question": "🎄 Melyik városba hív a *Mennyből az angyal* című karácsonyi ének?",
+    "options": [
+      "Betlehembe",
+      "Jeruzsálembe",
+      "Názáretbe",
+      "Rómába"
+    ],
+    "answer": 0,
+    "expl": "A *Mennyből az angyal* egyik legismertebb magyar karácsonyi énekünk. Az angyal Betlehembe hívja a pásztorokat.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 8,
+    "question": "🎄 Milyen színű ruhában ábrázolják hagyományosan a modern, üdítőreklámok által is népszerűsített Mikulást?",
+    "options": [
+      "piros-fehér",
+      "zöld-arany",
+      "kék-ezüst",
+      "tiszta fehér"
+    ],
+    "answer": 0,
+    "expl": "Bár a Mikulás alakja régebben zöld vagy barna ruhában is megjelent, a Coca-Cola 1930-as évekbeli karácsonyi kampánya véglegesen rögzítette a köztudatban a piros-fehér köpenyes figurát.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 9,
+    "question": "🎄 Melyik angol királyt koronázták meg a Westminster apátságban 1066 karácsonyán?",
+    "options": [
+      "I. (Könyves) Henriket",
+      "Hódító Vilmost",
+      "Oroszlánszívű Richárdot",
+      "Földnélküli Jánost"
+    ],
+    "answer": 1,
+    "expl": "A Westminster apátságban 1066 karácsonyán Hódító Vilmost koronázták meg, ezzel a hagyomány teremtődött. A Westminster apátság az angol-brit monarchia egyik legfontosabb helyszíne, ahol minden angol és brit uralkodó koronázása zajlik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-24",
+    "id": 10,
+    "question": "🎄 Melyik zöldség a karácsonyi étkezés hagyományos brit kísérője?",
+    "options": [
+      "káposzta",
+      "pasztinák",
+      "édesburgonya",
+      "kelbimbó"
+    ],
+    "answer": 3,
+    "expl": "A kelbimbó (Brussels sprouts) a karácsonyi étkezés hagyományos brit kísérője",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 1,
+    "question": "🎄 Ki festette a *Karácsony* című képet?",
+    "image": "img/20261225.jpg",
+    "options": [
+      "Székely Bertalan",
+      "Rippl-Rónai József",
+      "Mányoki Ádám",
+      "Barabás Miklós"
+    ],
+    "answer": 1,
+    "expl": "Rippl-Rónai József, 1903 körül.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 2,
+    "question": "🎄 Mi a neve annak a karácsonyi, házról házra járó dramatikus játéknak, amelyben a szereplők egy kis templom alakú dobozzal adják elő Jézus születésének történetét?",
+    "options": [
+      "betlehemezés",
+      "regölés",
+      "kántálás",
+      "busójárás"
+    ],
+    "answer": 0,
+    "expl": "A betlehemezés a legnépszerűbb magyar karácsonyi szokás, melynek elmaradhatatlan kelléke a templom alakú betlehem, a szereplők (pásztorok, angyalok) pedig verses, énekes párbeszédekkel köszöntik a házlakókat.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 3,
+    "question": "🎄 Melyik jellegzetes magyar karácsonyi sütemény elmaradhatatlan az ünnepi asztalról?",
+    "options": [
+      "bejgli",
+      "zserbó",
+      "flódni",
+      "mézeskalács"
+    ],
+    "answer": 0,
+    "expl": "A bejgli eredetileg Sziléziából származik, és a XIX. század második felében vált hagyományos magyar ünnepi étellé. A népi hiedelem szerint a mák a bőséget, a dió pedig a rontás elleni védelmet szolgálta.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 4,
+    "question": "🎄 Mit szimbolizál a magyar néphagyományban a karácsonyi asztal alá helyezett széna és szalma?",
+    "options": [
+      "a jászlat, amelyben Jézus feküdt",
+      "a téli termést",
+      "a jószágok téli eledelét",
+      "a meleget"
+    ],
+    "answer": 0,
+    "expl": "Az asztal alá tett szalmával a betlehemi jászolra emlékeztek. A vacsora után ezt a szalmát a gazda kivitte az állatok alá vagy a gyümölcsfákra kötözte, hogy a következő évben jó legyen a termés és az állatszaporulat.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 5,
+    "question": "🎄 Mi a neve annak a jellegzetes, karácsonyfa-díszként használt, csokoládéval bevont édességnek, amely hungarikumnak számít és kifejezetten a magyar ünnep része?",
+    "options": [
+      "habcsók",
+      "konyakmeggy",
+      "marcipánfigura",
+      "szaloncukor"
+    ],
+    "answer": 3,
+    "expl": "Bár az ősét, a fondant-cukrot a franciák találták fel, a szaloncukor karácsonyfára aggatásának szokása kizárólag Magyarországon alakult ki a XIX. században, nevét pedig a nagypolgári lakások „szalonjairól” kapta.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 6,
+    "question": "🎄 Milyen ajándékot NEM vittek a napkeleti bölcsek a kis Jézusnak?",
+    "options": [
+      "aranyat",
+      "ambróziát",
+      "tömjént",
+      "mirhát"
+    ],
+    "answer": 1,
+    "expl": "A hagyomány szerint a három bölcs aranyat, tömjént és mirhát vitt Betlehembe.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 7,
+    "question": "🎄 Hány király érkezik József Attila *Betlehemi királyok* című versében?",
+    "options": [
+      "kettő",
+      "három",
+      "négy",
+      "hét"
+    ],
+    "answer": 1,
+    "expl": "A vers a három napkeleti bölcs (Gáspár, Menyhért, Boldizsár) hagyományát dolgozza fel humorral és szeretettel.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 8,
+    "question": "🎄 Ki írta a „Szép Tündérország támad föl szívemben” kezdetű verssort?",
+    "options": [
+      "Ady Endre",
+      "Juhász Gyula",
+      "Babits Mihály",
+      "Dsida Jenő"
+    ],
+    "answer": 1,
+    "expl": "A híres sor Juhász Gyula *Karácsony felé* című verséből származik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 9,
+    "question": "🎄 Mi volt Hugh Grant karakterének keresztneve az *Igazából szerelem* című filmben?",
+    "options": [
+      "David",
+      "John",
+      "Arthur",
+      "Charles"
+    ],
+    "answer": 0,
+    "expl": "Az *Igazából szerelem* című filmben  a filmtörténet egyik legkedveltebb és legtöbbet idézett jelenetében Hugh Grant a brit miniszterelnököt alakítja David néven. Nem hivatalos stáblisták szerint teljes neve David Bower volt",
+    "type": "daily"
+  }, {
+    "date": "2026-12-25",
+    "id": 10,
+    "question": "🎄 Melyik ország küld 1947 óta minden évben karácsonyfát Londonba, köszönetképpen Nagy-Britannia II. világháborús segítségéért?",
+    "options": [
+      "Franciaország",
+      "Norvégia",
+      "Hollandia",
+      "Izland"
+    ],
+    "answer": 1,
+    "expl": "Norvégia 1947 óta minden évben karácsonyfát küld Londonba hálául az II. világháborúban nyújtott segítségért. A karácsonyfát a Trafalgar téren állítják fel, a norvég brit nagykövet és Westminster főpolgármestere is részt vesz a kivágásban.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 1,
+    "question": "🎄 Ki festette a *Mákos kalács* című képet?",
+    "image": "img/20261226.jpg",
+    "options": [
+      "Székely Bertalan",
+      "Rippl-Rónai József",
+      "Mányoki Ádám",
+      "Barabás Miklós"
+    ],
+    "answer": 2,
+    "expl": "Mányoki Ádám, 1903 körül.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 2,
+    "question": "🎄 Melyik országból származik a szilveszteri szokás, miszerint az éjféli harangszóra pontosan 12 szem szőlőt kell megenni a szerencséért?",
+    "options": [
+      "Olaszországból",
+      "Görögországból",
+      "Spanyolországból",
+      "Franciaországból"
+    ],
+    "answer": 2,
+    "expl": "A „las doce uvas de la suerte” hagyománya a 20. század elejére nyúlik vissza, amikor a spanyol szőlőtermelők egy hatalmas többlettermés után így próbálták népszerűsíteni a gyümölcsüket.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 3,
+    "question": "🎄 Ki a zeneszerzője a *Karácsonyi oratórium*nak?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Giuseppe Verdi",
+      "Richard Wagner",
+      "Ludwig von Beethoven"
+    ],
+    "answer": 0,
+    "expl": "A *Karácsonyi oratórium* Johann Sebastian Bach műve, amelyet 1734-1735 között írt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 4,
+    "question": "🎄 Melyik növény az, amelyik a karácsonyi hagyományok szerint a szerelmet és a békét szimbolizálja, és amely alatt szokás megcsókolni egymást?",
+    "options": [
+      "fagyöngy",
+      "borostyán",
+      "magyal",
+      "mikulásvirág"
+    ],
+    "answer": 0,
+    "expl": "A skandináv mitológiából eredő hagyomány szerint a fagyöngy a szeretet és a megbocsátás növénye; ha két haragos találkozott alatta az erdőben, aznapra fegyverszünetet kötöttek.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 5,
+    "question": "🎄 Hol él a skandináv legenda szerint Joulupukki, az igazi Mikulás?",
+    "options": [
+      "Finnországban",
+      "Izlandon",
+      "Grönlandon",
+      "Norvégiában"
+    ],
+    "answer": 0,
+    "expl": "A finn Mikulás otthona Lappföldön, Rovaniemi városában található, ahol saját postahivatala is van, ahová a világ minden tájáról érkeznek a gyerekek levelei.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 6,
+    "question": "🎄 Hány betörő próbál meg bejutni Kevinék házába a *Reszkessetek, betörők!* első részében?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "expl": "A magukat „Vizes Banditáknak” nevező párost, Harryt és Marvot Joe Pesci és Daniel Stern alakították, akiknek a karakterei legendássá váltak a rengeteg humoros és fájdalmas csapda miatt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 7,
+    "question": "🎄 Melyik karácsonyi vígjátékban alakítja Jim Carrey a zöld, szőrös lényt, aki tönkre akarja tenni Kifalva ünnepét?",
+    "options": [
+      "Mi a manó?",
+      "A Grincs",
+      "Télapu",
+      "Kelepce"
+    ],
+    "answer": 1,
+    "expl": "Jim Carrey-re minden forgatási napon 3-8 órán át sminkelték rá a Grincs jelmezét, ami annyira megterhelő és klausztrofób volt, hogy a színésznek egy CIA-ügynök segített technikákkal elviselni a kínokat.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 8,
+    "question": "🎄 Kik a főszereplői a karácsony másnapjától vízkeresztig tartó szokásnak, akik bőség- és termékenységvarázsló énekeket mondanak?",
+    "options": [
+      "regősök",
+      "betlehemesek",
+      "lucázók",
+      "kántálók"
+    ],
+    "answer": 0,
+    "expl": "A regölés egy ősi, még a honfoglalás korából eredő téli szokás. A regősök láncos bottal és köcsögdudával járták a falut, és refrénjükkel („Haj, regő rejtem, azt a csodafiúszarvast...”) áldást hoztak a házakra.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 9,
+    "question": "🎄 Melyik költő írta a *Betlehemi királyok* című verset?",
+    "options": [
+      "József Attila",
+      "Ady Endre",
+      "Kosztolányi Dezső",
+      "Reményik Sándor"
+    ],
+    "answer": 0,
+    "expl": "A Betlehemi királyok József Attila egyik legismertebb gyermek- és ünnepi verse.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-26",
+    "id": 10,
+    "question": "🎄 Egy hazai népszokás szerint szentestén hogyan lehet felismerni a boszorkányokat?",
+    "options": [
+      "A Luca-székre állva",
+      "Fokhagymakoszorút viselve",
+      "A karácsonyi asztal alá bújva",
+      "A templomajtóban gyertyát gyújtva"
+    ],
+    "answer": 0,
+    "expl": "A néphit szerint aki Luca napján kezdte faragni a Luca-széket, és azt szentestére elkészítette, majd az éjféli misén ráállt, felismerhette a boszorkányokat. Ezután azonban sietve haza kellett menekülnie, mert a boszorkányok üldözőbe vehették.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 1,
+    "question": "Kinek tulajdonítják a következő szállóigét: „Shakespeare-t vagy jól, vagy sehogy, de adni kell!”?",
+    "options": [
+      "Jászai Marinak",
+      "Podmaniczky Frigyesnek",
+      "Paulay Edének",
+      "Kosztolányi Dezsőnek"
+    ],
+    "answer": 1,
+    "expl": "A „kockás báróként” is ismert Podmaniczky Frigyes (a Nemzeti Színház és az Opera egykori intendánsa) ezzel a mondattal a színvonalas, kompromisszummentes magyar színjátszás alapjait fektette le.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 2,
+    "question": "Ki volt Charles Dickens regényhőse, akit saját gyerekkori énjéről mintázott?",
+    "options": [
+      "Twist Olivér",
+      "Pip",
+      "Copperfield Dávid",
+      "Tim Cratchit"
+    ],
+    "answer": 2,
+    "expl": "Copperfield Dávid, a regényben leírt gyári gyerekmunka és a kemény észak-londoni évek szinte egy az egyben Dickens saját, traumatikus gyerekkorát tükrözik",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 3,
+    "question": "Mi a varicella?",
+    "options": [
+      "a bárányhimlővírus",
+      "egy különleges tészta",
+      "egy operaműfaj",
+      "ősi római költészet"
+    ],
+    "answer": 0,
+    "expl": "A varicella (bárányhimlő) egy erősen fertőző,  vírus okozta gyermekkori betegség, amely hólyagos kiütésekkel jár",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 4,
+    "question": "Melyik tudóst nevezik „a matematika fejedelmének” (Princeps mathematicorum)?",
+    "options": [
+      "Gottfried Wilhelm Leibniz",
+      "Carl Friedrich Gauss",
+      "Albert Einstein",
+      "Leonhard Euler"
+    ],
+    "answer": 1,
+    "expl": "Gauss olyan sok területen alkotott maradandót, hogy a tudóstársadalom már életében ezzel a fejedelmi címmel tüntette ki",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 5,
+    "question": "Miről volt nevezetes Janus római isten?",
+    "options": [
+      "Három feje volt",
+      "Kétarcú volt",
+      "Kecskelábai voltak",
+      "Félig ember, félig bika volt"
+    ],
+    "answer": 1,
+    "expl": "Janus a kezdet és a vég, a kapuk és az átjárók istene a római mitológiában. Két arca közül az egyik a múltba, a másik a jövőbe tekint – róla nevezték el az év első hónapját, a Januárt (Ianuarius) is, mint az új év kapuját",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 6,
+    "question": "Hány lábujja van egy közönséges struccnak a két lábán együttvéve?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "expl": "A strucc az egyetlen olyan ma élő madárfaj a világon, amelynek mindössze két lábujja van lábanként (egy hatalmas, pata-szerű belső és egy kisebb külső). Ez a különleges evolúciós alkalmazkodás teszi őt a madárvilág abszolút futóbajnokává: a kevesebb ujj csökkenti a talajjal való súrlódást, így képes akár 70 km/h-s sebességgel is száguldani a szavannán.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 7,
+    "question": "Kinek a kutyájáról írta meg egyik leghíresebb, máig játszott szerelmi komédiáját Lope de Vega?",
+    "options": [
+      "A király",
+      "A gróf",
+      "A kertész",
+      "A koldus"
+    ],
+    "answer": 2,
+    "expl": "A kertész kutyája (El perro del hortelano) cím egy spanyol közmondásra utal: „olyan, mint a kertész kutyája, aki se nem eszik a káposztából, se a másét nem hagyja”. A történetben a főúri Diana hercegnő szerelmes lesz a titkárába, de a rangja miatt nem akar hozzámenni – viszont azt sem bírja elviselni, ha a férfi más nőt szeret, pontosan úgy viselkedve, mint a közmondásbeli kutya.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 8,
+    "question": "Milyen állat Dr. Seuss karaktere, Horton?",
+    "options": [
+      "macska",
+      "elefánt",
+      "juh",
+      "kakas"
+    ],
+    "answer": 1,
+    "expl": "A *Horton* című filmből ismerős Dr. Seuss-karakter elefánt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 9,
+    "question": "Ki a zeneszerzője a *Cigányszerelem* című operettnek?",
+    "options": [
+      "Fényes Szabolcs",
+      "Lehár Ferenc",
+      "Huszka Jenő",
+      "Eisemann Mihály"
+    ],
+    "answer": 1,
+    "expl": "A *Cigányszerelem* Lehár Ferenc háromfelvonásos operettje.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-27",
+    "id": 10,
+    "question": "Autóbalesetben tragikus hirtelenséggel meghal Diana walesi hercegné Párizsban; Magyarországon sikeres népszavazást tartanak a NATO-csatlakozásról; a mozikban bemutatják James Cameron *Titanic* című, rekordokat döntő filmjét; elindul a két legnagyobb hazai országos kereskedelmi televíziócsatorna, az RTL Klub és a TV2. Mikor?",
+    "options": [
+      "1997",
+      "1991",
+      "1989",
+      "2001"
+    ],
+    "answer": 0,
+    "expl": "1997-ben történtek ezek az események",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 1,
+    "question": "Melyik az az egyházi ünnep, amelyet a Heródes által Betlehemben megöletett 2 évesnél fiatalabb fiúgyermekek emlékére tartanak?",
+    "options": [
+      "Aprószentek ünnepe",
+      "Vértanúk emléknapja",
+      "Szent Miklós ünnepe („Mikulás”)",
+      "A Szent Család ünnepe"
+    ],
+    "answer": 0,
+    "expl": "Aprószenteknek az újszövetségi hagyomány szerint Heródes által Jézus születése után lemészároltatott két év alatti fiúgyermekeket nevezik a katolikus keresztények. Ünnepüket karácsonyt követően, december 28-án tartják.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 2,
+    "question": "Mi volt a neve a Szent István által veretett pénzérmének?",
+    "options": [
+      "dénár",
+      "tallér",
+      "krajcár",
+      "korona"
+    ],
+    "answer": 0,
+    "expl": "A Szent István által veretett pénzérme a dénár volt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 3,
+    "question": "Mit mérünk a spektrométerrel?",
+    "options": [
+      "súrlódást",
+      "hallást",
+      "sugárzást",
+      "szintkülönbséget"
+    ],
+    "answer": 2,
+    "expl": "A spektrométer sugárzások mérésére szolgál.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 4,
+    "question": "Ki fedezte fel az Uránusz bolygót?",
+    "options": [
+      "Kopernikusz",
+      "Johannes Kepler",
+      "William Herschel",
+      "Galileo Galilei"
+    ],
+    "answer": 2,
+    "expl": "1781. március 13-án William Herschel fedezte fel az Uránusz bolygót.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 5,
+    "question": "Melyik ország hivatalos nyelve az urdu?",
+    "options": [
+      "Indonézia",
+      "Fülöp-szigetek",
+      "Pakisztán",
+      "Mongólia"
+    ],
+    "answer": 2,
+    "expl": "Az urdu vagy lashkari nyelv Pakisztánban és Indiában hivatalos. Afganisztánban és Bangladesben kisebbségi nyelvként beszélik, hivatalos státusz nélkül.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 6,
+    "question": "Ki vetette fel először a nyári időszámítás ötletét?",
+    "options": [
+      "Benjamin Franklin",
+      "I. Ferenc József",
+      "Alexander Fleming",
+      "Albert Einstein"
+    ],
+    "answer": 0,
+    "expl": "A nyári időszámítás ötletét Benjamin Franklin 1784-ben vetette fel, de ennek megvalósítása több évszázadot váratott magára. 1916. április 30-án vezették be először Németországban és az Osztrák—Magyar Monarchiában, Magyarországon 1980 óta rendszeresen állítják át az órákat",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 7,
+    "question": "Minek az istennője Diana a római mitológiában?",
+    "options": [
+      "vadászat",
+      "tudás",
+      "szépség",
+      "háború"
+    ],
+    "answer": 0,
+    "expl": "Diana a vadászat istennője.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 8,
+    "question": "Hol végezték ki Dózsa Györgyöt?",
+    "options": [
+      "Temesváron",
+      "Aradon",
+      "Cegléden",
+      "Nagylakon"
+    ],
+    "answer": 0,
+    "expl": "Dózsa Györgyöt Temesváron, 1514. július 20-án végezték ki.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 9,
+    "question": "Mi a neve Mózes első könyvének?",
+    "options": [
+      "Deuteronomium",
+      "Exodus",
+      "Genesis",
+      "Numeri"
+    ],
+    "answer": 2,
+    "expl": "Mózes első könyvének neve *Genesis*, vagyis a *Teremtés könyve*.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-28",
+    "id": 10,
+    "question": "Philadelphiában elfogadják és kiadják az Amerikai Függetlenségi Nyilatkozatot; Adam Smith megjelenteti a modern közgazdaságtan alapművét, *A nemzetek gazdagságát*; Mária Terézia elrendeli a jezsuita rend feloszlatása utáni vagyon zár alá vételét, és dönt a nagyszombati egyetem Budára költöztetéséről; Bécsben bemutatják Wolfgang Amadeus Mozart első jelentősebb operáit. Mikor?",
+    "options": [
+      "1776",
+      "1804",
+      "1749",
+      "1854"
+    ],
+    "answer": 0,
+    "expl": "Ezek az események 1776-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 1,
+    "question": "Hány év az emberöltő?",
+    "options": [
+      "~harminc év",
+      "~negyven év",
+      "~ötven év",
+      "~száz év"
+    ],
+    "answer": 0,
+    "expl": "Az emberöltő az az idő, amely alatt az egy időben született gyerekek felnőnek, és maguk is szülőkorba lépnek, tehát ~harminc év.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 2,
+    "question": "Melyikük nem Lear Király lánya, Shakespeare drámájában?",
+    "options": [
+      "Goneril",
+      "Regan",
+      "Curan",
+      "Cordelia"
+    ],
+    "answer": 2,
+    "expl": "Shakespeare *Lear Király* drámájában Curan az udvaronc, lányai Goneril, Regan és Cordelia",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 3,
+    "question": "Ki az istenek hírnöke a görög mitológiában?",
+    "options": [
+      "Hektór",
+      "Atlasz",
+      "Irisz",
+      "Kalüpszó"
+    ],
+    "answer": 2,
+    "expl": "Az istenek hírnöke a görög mitológiában Irisz volt.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 4,
+    "question": "Melyik hónapban hozhatnak hirtelen jött, zord, fagyos időjárást a népi kalendáriumban fagyosszentekként emlegetett szentek?",
+    "options": [
+      "Március",
+      "Április",
+      "Május",
+      "November"
+    ],
+    "answer": 2,
+    "expl": "Bár a május már a virágzás és a melegedés időszaka, a népi megfigyelések szerint Pongrác, Szervác és Bonifác napjain (május 12., 13., 14.) menetrendszerűen érkezik egy sarkvidéki, hideg légáramlat.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 5,
+    "question": "Melyik földrészen volt őshonos a mára kihalt erszényesfarkas?",
+    "options": [
+      "Európa",
+      "Dél-Amerika",
+      "Ausztrália",
+      "Afrika"
+    ],
+    "answer": 2,
+    "expl": "Az erszényesfarkas vagy tasmán tigris (Thylacinus cynocephalus) Ausztráliában volt őshonos.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 6,
+    "question": "Melyik országban uralkodott a Premysl-uralkodócsalád?",
+    "options": [
+      "Svédországban",
+      "Lengyelországban",
+      "Oroszországban",
+      "Csehországban"
+    ],
+    "answer": 3,
+    "expl": "A Premysl-uralkodócsalád Csehországban uralkodott.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 7,
+    "question": "Melyik keresztnév eredeti jelentése áfonya?",
+    "options": [
+      "Katalin",
+      "Mirtill",
+      "Ingrid",
+      "Klára"
+    ],
+    "answer": 1,
+    "expl": "A Mirtill eredeti jelentése áfonya.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 8,
+    "question": "Melyik ország a kukorica őshazája?",
+    "options": [
+      "Portugália",
+      "India",
+      "Mexikó",
+      "Új-Zéland"
+    ],
+    "answer": 2,
+    "expl": "A kukorica Mexikóból származik.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 9,
+    "question": "Ki játszotta az *Esőember* című film autista főhősének testvérét?",
+    "options": [
+      "Tom Cruise",
+      "Richard Gere",
+      "Dustin Hoffman",
+      "Michael Douglas"
+    ],
+    "answer": 0,
+    "expl": "A Dustin Hoffman által alakított „Esőember” testvérét Tom Cruise játszotta.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-29",
+    "id": 10,
+    "question": "Hazánkban törvénybe iktatják a pengő bevezetését, amely felváltja a teljesen elértéktelenedett koronát; a parlament hivatalosan is nemzeti ünneppé nyilvánítja március 15-ét; Rómában Bethlen István miniszterelnök és Benito Mussolini aláírja a magyar–olasz barátsági szerződést; Charles Lindbergh egyedül repüli át az Atlanti-óceánt, és bemutatják az első egészestés hangosfilmet (*A dzsesszénekes*). Mikor?",
+    "options": [
+      "1899",
+      "1911",
+      "1927",
+      "1946"
+    ],
+    "answer": 2,
+    "expl": "Ezek az események 1927-ben történtek.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-30",
+    "id": 1,
+    "question": "*Ványa bácsi*, *Sirály*, *A három nővér*, *Cseresznyéskert*. Kinek a művei?",
+    "options": [
+      "Tolsztoj",
+      "Gorkij",
+      "Csehov",
+      "Asimov"
+    ],
+    "answer": 2,
+    "expl": "A felsorolt művek Csehov munkái.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-30",
+    "id": 2,
+    "question": "Ki az orvosok és a kórházak védőszentje?",
+    "options": [
+      "Szent Gellért",
+      "Szent Ambrosius",
+      "Szent Rókus",
+      "Szent Péter"
+    ],
+    "answer": 2,
+    "expl": "Az orvosok és kórházak védőszentje Szent Rókus.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-30",
+    "id": 3,
+    "question": "Melyik mitológia szereplői a gorgók?",
+    "options": [
+      "skandináv",
+      "görög",
+      "római",
+      "germán"
+    ],
+    "answer": 1,
+    "expl": "A gorgók a görög mitológia alakjai.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-30",
+    "id": 4,
+    "question": "Mit jelent a régi magyar népnyelvben használt „pityizál” kifejezés?",
+    "options": [
+      "hangosan sír",
+      "iszogat, iddogál",
+      "macskákat etet",
+      "egyenget, elsimít"
+    ],
+    "answer": 1,
+    "expl": "Pityizál: iszogat, iddogál",
+    "type": "daily"
+  }, {
+    "date": "2026-12-30",
+    "id": 5,
+    "question": "Ki írta a *Pickwick Klub* című regényt?",
+    "options": [
+      "Mark Twain",
+      "Charles Dickens",
+      "Ernest Hemingway",
+      "Arthur Miller"
+    ],
+    "answer": 1,
+    "expl": "A *Picwick Klub* Dickens regénye.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-30",
+    "id": 6,
+    "question": "Egy évben hány hónapnak van harminc napja?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "expl": "Április, június, szeptember és november hónapok 30 naposak.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-30",
+    "id": 7,
+    "question": "Hol volt a „népek csatája”?",
+    "options": [
+      "Lipcsénél",
+      "Austerlitznél",
+      "Augsburgnál",
+      "Marengónál"
+    ],
+    "answer": 0,
+    "expl": "A „népek csatájának” (1813. október 16—19.) a lipcsei csatát nevezzük, melyben a szövetséges osztrák—orosz—porosz—svéd hadsereg megsemmisítő vereséget mért I. Napóleon francia hadseregére",
+    "type": "daily"
+  }, {
+    "date": "2026-12-30",
+    "id": 8,
+    "question": "Mire használták a biga kifejezést az ókori rómaiak?",
+    "options": [
+      "kétkerekű kocsi",
+      "nehéz gyalogsági pajzs",
+      "kétélű rövid kard",
+      "hadvezér"
+    ],
+    "answer": 0,
+    "expl": "Az ókori rómaiak kétlovas, kétkerekű hadiszekere, amit versenykocsiként is használtak",
+    "type": "daily"
+
+  }, {
+    "date": "2026-12-30",
+    "id": 9,
+    "question": "Melyik sztár az alapítója a Plan B nevű filmprodukciós cégnek?",
+    "options": [
+      "Brendan Fraser",
+      "Tom Hanks",
+      "Brad Pitt",
+      "Harrison Ford"
+    ],
+    "answer": 2,
+    "expl": "A Plan B Entertainment, közismertebb nevén Plan B, amerikai filmgyártó cég, amelyet 2001. november 2-án alapított Brad Pitt, Brad Grey, Kristin Hahn és Jennifer Aniston.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-30",
+    "id": 10,
+    "question": "Mária Terézia az Erdélyi Udvari Kancellária elnökévé nevezi ki Samuel von Brukenthalt; a Dunántúlon a katonaság erőszakkal fojtja el az úrbéri rendelet bevezetése előtti utolsó nagy jobbágymozgalmakat; Londonban James Christie megrendezi első hivatalos aukcióját, megalapítva a Christie’s aukciósházat; Henry Cavendish felfedezi és leírja a hidrogéngázt. Mikor?",
+    "options": [
+      "1766",
+      "1745",
+      "1788",
+      "1801"
+    ],
+    "answer": 0,
+    "expl": "Ezek az események 1766-ben történtek",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 1,
+    "question": "Ki ellen követtek el merényletet 1916 decemberében Szentpéterváron?",
+    "options": [
+      "II. Miklós cár",
+      "Ferenc Ferdinánd főherceg",
+      "Grigorij Jefimovics Raszputyin",
+      "Vlagyimir Iljics Lenin"
+    ],
+    "answer": 2,
+    "expl": "Raszputyin meggyilkolása a történelem egyik legbizarrabb merénylete: Juszupov herceg és összeesküvő társai először ciánnal mérgezett süteményt és bort adtak neki, ami hatástalan maradt. Ezután többször rálőttek, és késsel is megszúrták, de a „szent ördög” még ekkor is élt és menekülni próbált – végül megkötözték, és a fagyos Néva folyóba dobták, ahol a boncolás szerint a halálát fulladás okozta.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 2,
+    "question": "Melyik városban rendezték meg a legelső téli olimpiát 1924-ben?",
+    "options": [
+      "Grenoble",
+      "Chamonix",
+      "Párizs",
+      "Albertville"
+    ],
+    "answer": 1,
+    "expl": "A rendezvényt eredetileg nem is olimpiának, hanem „Nemzetközi Téli Sporthétnek” nevezték, és a párizsi nyári játékok kísérőeseménye volt. Csak a hatalmas siker után, utólag, 1925-ben nyilvánította a Nemzetközi Olimpiai Bizottság hivatalosan is a legelső téli olimpiai játékoknak.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 3,
+    "question": "„Úgy döntöttem, hogy gazember leszek” – ki mondja ezt magáról Shakespeare egyik drámájában?",
+    "options": [
+      "Macbeth",
+      "Jago",
+      "III. Richárd",
+      "Hamlet"
+    ],
+    "answer": 2,
+    "expl": "Mivel testi fogyatékosságai miatt III. Richárd úgy érzi, a békeidőben nem terem számára babér, tudatosan dönt úgy, hogy a hatalom megszerzéséért gátlástalan és gonosz lesz",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 4,
+    "question": "Melyik napon zárul le hivatalosan a karácsonyi ünnepkör a magyar néphagyományban és az egyházi évben, amikor szokás a karácsonyfát lebontani?",
+    "options": [
+      "vízkeresztkor (január 6.)",
+      "újév napján (január 1.)",
+      "aprószentek napján (december 28.)",
+      "gyertyaszentelőkor (február 2.)"
+    ],
+    "answer": 2,
+    "expl": "Vízkereszt (Epifánia) a háromkirályok látogatásának és Jézus megkeresztelkedésének az ünnepe. Ezzel a nappal ér véget a karácsonyi időszak, és kezdetét veszi a vidám, báli és lakodalmas farsangi szezon.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 5,
+    "question": "Melyik felfedező élt a legkorábban?",
+    "options": [
+      "James Cook",
+      "Magellán",
+      "Bartolomeu Diaz",
+      "Marco Polo"
+    ],
+    "answer": 3,
+    "expl": "A felsorolt felfedezők közül Marco Polo élt a legkorábban (1254-1324).",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 6,
+    "question": "A napóleoni háborúk idején, 1809-ben a francia fősereg magyar földön is megütközött a nemesi felkelőkkel. Hol zajlott ez a híres csata?",
+    "options": [
+      "Pákozd",
+      "Segesvár",
+      "Győr",
+      "Isaszeg"
+    ],
+    "answer": 0,
+    "expl": "A napóleoni seregek Győrnél vívták az úgynevezett kismartoni/győri csatát.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 7,
+    "question": "Melyik Shakespeare-műben szerepel a következő mondat: „Kölcsönt ne végy, ne adj”?",
+    "options": [
+      "Sok hűhó semmiért",
+      "A velencei kalmár",
+      "Hamlet, dán királyfi",
+      "A vihar"
+    ],
+    "answer": 2,
+    "expl": "Shakespeare: *Hamlet, dán királyfi* című művében szerepel az idézet.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 8,
+    "question": "Melyik városunk főterén végezték ki a lőcsei fehér asszonyt?",
+    "options": [
+      "Debrecen",
+      "Pécs",
+      "Győr",
+      "Miskolc"
+    ],
+    "answer": 2,
+    "expl": "A lőcsei fehér asszonyt, Géczy Juliannát (Korponay Jánosné) 1714. szeptember 25-én a győri vár piacán végezték ki. Jókai Mór romantikus regényben dolgozta fel az asszony életét, s ennek nyomán máig úgy él a köztudatban mint Lőcse árulója, aki 1710-ben beengedte a császári csapatokat a városba. Valójában csupán üzeneteket, leveleket közvetített a védők és az ostromló csapatok parancsnoka, Georg Löffelholz altábornagy között, s a város tárgyalások eredményeképp, szabályos kapituláció útján került a császáriak kezére.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 9,
+    "question": "A görög mitológiában melyik szereplő fosztotta meg apját hatalmától, vette feleségül nővérét és ette meg saját gyermekeit?",
+    "options": [
+      "Kronosz",
+      "Héphaisztosz",
+      "Poszeidón",
+      "Hádész"
+    ],
+    "answer": 0,
+    "expl": "A görög mitológiában Kronosz apjától, Uránosztól elvette a hatalmat, feleségül vette nővérét, Rheát és lenyelte gyermekeit, hogy ne veszélyeztessék uralmát.",
+    "type": "daily"
+  }, {
+    "date": "2026-12-31",
+    "id": 10,
+    "question": "Véget ér a török–görög háború; az olasz király Benito Mussolinit bízza meg a kormányalapítással; hivatalosan megalakul a Szovjetunió; Howard Carter felfedezi Tutanhamon fáraó sírját a Királyok völgyében; Magyarországot felveszik a Népszövetségbe. Mikor?",
+    "options": [
+      "1909",
+      "1915",
+      "1922",
+      "1935"
+    ],
+    "answer": 2,
+    "expl": "1922-ben történtek ezek az események.",
+    "type": "daily"
+  }
+]
