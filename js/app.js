@@ -259,11 +259,25 @@ function showResults() {
         ${item.wasCorrect ? "✅" : "❌"}
       </p>
     `;
+    // IDE JÖJJÖN
+    if (item.quote) {
+      html += `
+      <blockquote class="fst-italic my-2">
+        „${item.quote}”
+      </blockquote>
+    `;
+    }
     if (item.type === "sort") {
       html += `
       <p>
       <strong>Helyes sorrend:</strong>
       ${item.correctOrder.join(" ⇒ ")}
+      </p>
+      `;
+      html += `
+      <p>
+        <strong>Magyarázat:</strong>
+        ${item.expl}
       </p>
       `;
       html += `
