@@ -480,6 +480,11 @@ hr {
   color: #b30000;
 }
 
+div .question-extra {
+  font-size: 1rem;
+  font-style: italic;
+  padding: 14px 22px;
+}
 
 p .fst-italic {
   font-size: 1rem;
