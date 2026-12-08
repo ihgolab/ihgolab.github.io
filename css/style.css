@@ -479,3 +479,11 @@ hr {
   background: #ffe0e0;
   color: #b30000;
 }
+
+
+p .fst-italic {
+  font-size: 1rem;
+  font-style: italic;
+  padding: 0 18px;
+  margin: 8px 4px !important;
+}  
