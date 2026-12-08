@@ -84,21 +84,51 @@ function loadQuestion() {
 function loadClassicQuestion(q) {
   questionText.innerHTML = q.question;
 
+  // Töröljük az előző kérdés extra elemeit
+  document.querySelectorAll(".question-extra")
+  .forEach(el => el.remove());
+
+  // 🖼️ Kép
+  if (q.image) {
+    const img = document.createElement("img");
+    img.src = q.image;
+    img.alt = "Kapcsolódó kép";
+    img.className =
+      "question-extra img-fluid my-2 rounded shadow-sm";
+
+    questionText.parentNode.insertBefore(
+      img,
+      optionContainer);
+  }
+
+  // 🗣️ Idézet
+  if (q.quote) {
+    const blockquote =
+      document.createElement("blockquote");
+
+    blockquote.className =
+      "question-extra blockquote fst-italic my-2";
+
+    blockquote.innerHTML = `„${q.quote}”`;
+
+    questionText.parentNode.insertBefore(
+      blockquote,
+      optionContainer);
+  }
+
   const shuffledOptions =
     q.options.map((option, index) => ({
-      text: option,
-      originalIndex: index
-    }));
+        text: option,
+        originalIndex: index
+      }));
 
   for (let i = shuffledOptions.length - 1; i > 0; i--) {
     const j = Math.floor(
-      Math.random() * (i + 1)
-    );
+        Math.random() * (i + 1));
 
     [shuffledOptions[i], shuffledOptions[j]] =
-    [shuffledOptions[j], shuffledOptions[i]];
+      [shuffledOptions[j], shuffledOptions[i]];
   }
-
   shuffledOptions.forEach((item) => {
     const div = document.createElement("div");
     div.className = "option";
