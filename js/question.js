@@ -5735,7 +5735,7 @@ let question = [
       "102",
       "122"
     ],
-    "answer": 0,
+    "answer": 1,
     "expl": "82 pontszerző zóna van a dartstáblán: 20 × 4 + 2",
     "type": "daily"
   }, {
