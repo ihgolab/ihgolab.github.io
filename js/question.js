@@ -6855,7 +6855,7 @@ let question = [
   }, {
     "date": "12-20",
     "id": 10,
-    "question": "A világ számítástechnikai rendszerei nagyobb összeomlás nélkül vészelik át az ezredfordulós &#39;Y2K&#39; átállást; Magyarország az államalapítás ezeréves évfordulóját ünnepli, a Szent Koronát a Parlamentbe szállítják; Sydney-ben megrendezik a XXVII. nyári olimpiai játékokat, ahol Csollány Szilveszter aranyérmet szerez; Vlagyimir Putyint először választják meg Oroszország elnökévé. Mikor?",
+    "question": "A világ számítástechnikai rendszerei nagyobb összeomlás nélkül vészelik át az ezredfordulós „Y2K” átállást; Magyarország az államalapítás ezeréves évfordulóját ünnepli, a Szent Koronát a Parlamentbe szállítják; Sydney-ben megrendezik a XXVII. nyári olimpiai játékokat, ahol Csollány Szilveszter aranyérmet szerez; Vlagyimir Putyint először választják meg Oroszország elnökévé. Mikor?",
     "options": [
       "1996",
       "2000",
