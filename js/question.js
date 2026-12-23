@@ -7187,7 +7187,7 @@ let question = [
       "a gyémántcsiszolásról",
       "a csipkeverésről"
     ],
-    "answer": 0,
+    "answer": 1,
     "expl": "A híres kék-fehér delfti porcelán (fajansz) a XVII. században vált világhírűvé, amikor a holland fazekasok elkezdték utánozni a rendkívül drága kínai porcelánt.",
     "type": "daily"
   }, {
