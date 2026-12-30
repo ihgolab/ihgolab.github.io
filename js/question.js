@@ -12235,7 +12235,5 @@ let question = [
     "answer": 0,
     "expl": "Ezek az események 1709-ben történtek",
     "type": "daily"
-  },
-
-    
+  }
 ]
