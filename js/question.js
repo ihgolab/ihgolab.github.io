@@ -8218,7 +8218,7 @@ let question = [
       "aprószentek napján (december 28.)",
       "gyertyaszentelőkor (február 2.)"
     ],
-    "answer": 2,
+    "answer": 0,
     "expl": "Vízkereszt (Epifánia) a háromkirályok látogatásának és Jézus megkeresztelkedésének az ünnepe. Ezzel a nappal ér véget a karácsonyi időszak, és kezdetét veszi a vidám, báli és lakodalmas farsangi szezon.",
     "type": "daily"
   }, {
@@ -8244,7 +8244,7 @@ let question = [
       "Győr",
       "Isaszeg"
     ],
-    "answer": 0,
+    "answer": 2,
     "expl": "A napóleoni seregek Győrnél vívták az úgynevezett kismartoni/győri csatát.",
     "type": "daily"
   }, {
