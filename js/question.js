@@ -8485,7 +8485,7 @@ let question = [
   }, {
     "date": "1-2",
     "id": 5,
-    "question": "Hol zajlottak búr háborúk?",
+    "question": "Hol zajlottak a búr háborúk?",
     "options": [
       "Bulgáriában",
       "Kínában",
@@ -8635,7 +8635,7 @@ let question = [
       "tüdővészben",
       "balesetben"
     ],
-    "answer": 0,
+    "answer": 1,
     "expl": "Giacomo Puccini háromfelvonásos operájának, a *Pillangókisasszony*nak főhőse Cso-csoszán harakirit követ el.",
     "type": "daily"
   }, {
@@ -8649,7 +8649,7 @@ let question = [
       "Thalia"
     ],
     "answer": 0,
-    "expl": "Három nővér: Klóthó, Lakheszisz és Atroposz a görög mitológiában a Moirák, vagyis a sors istennői, ők fonják, szövik és vágják el az emberi élet fonalát. Római megfelelőik a Párkák (Nona, Decima és Morta).",
+    "expl": "A három grácia (khariszok) a báj és öröm istennői, a szépség, a kellem, a kreativitás, a hála és a természet harmóniájának megtestesítői: Aglaia (Ragyogó), Euphroszüné (Öröm) és Thalia (Virágzó). A három nővér: Klóthó, Lakheszisz és Atroposz a görög mitológiában a Moirák, vagyis a sors istennői, ők fonják, szövik és vágják el az emberi élet fonalát.",
     "type": "daily"
   }, {
     "date": "1-3",
