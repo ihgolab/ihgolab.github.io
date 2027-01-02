@@ -8492,8 +8492,8 @@ let question = [
       "Argentínában",
       "Dél-Afrikában"
     ],
-    "answer": 0,
-    "expl": "Nagy-Britannia hódító háborúi a dél-afrikai búrok ellen az arany- és gyémántmezők megszerzéséért (1880—81, 1889—1902). Az első háborúban a Én Transvaal köztársaság kivívta függetlenségét. Az angol gyarmatosító politika által provokált második háborúban Transvaal és Oranje [a államok angol gyarmati fennhatóság alá kerültek.",
+    "answer": 3,
+    "expl": "Nagy-Britannia hódító háborúi a dél-afrikai búrok ellen az arany- és gyémántmezők megszerzéséért (1880—81, 1889—1902). Az első háborúban a Transvaal köztársaság kivívta függetlenségét. Az angol gyarmatosító politika által provokált második háborúban Transvaal és Oranje államok angol gyarmati fennhatóság alá kerültek.",
     "type": "daily"
   }, {
     "date": "1-2",
